@@ -1,0 +1,357 @@
+{
+  "id": "daily-2027-04-26",
+  "playDate": "2027-04-26",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "T",
+      "K",
+      "G",
+      "X",
+      "S",
+      "T",
+      "R",
+      "O",
+      "L",
+      "L"
+    ],
+    [
+      "G",
+      "E",
+      "S",
+      "U",
+      "G",
+      "N",
+      "L",
+      "T",
+      "N",
+      "B"
+    ],
+    [
+      "V",
+      "M",
+      "U",
+      "E",
+      "R",
+      "W",
+      "G",
+      "O",
+      "J",
+      "O"
+    ],
+    [
+      "M",
+      "H",
+      "F",
+      "E",
+      "D",
+      "G",
+      "N",
+      "W",
+      "J",
+      "A"
+    ],
+    [
+      "U",
+      "P",
+      "V",
+      "J",
+      "A",
+      "O",
+      "T",
+      "E",
+      "T",
+      "R"
+    ],
+    [
+      "T",
+      "A",
+      "C",
+      "L",
+      "F",
+      "Q",
+      "J",
+      "R",
+      "Z",
+      "D"
+    ],
+    [
+      "T",
+      "Y",
+      "A",
+      "R",
+      "L",
+      "P",
+      "V",
+      "P",
+      "N",
+      "T"
+    ],
+    [
+      "S",
+      "X",
+      "U",
+      "X",
+      "N",
+      "M",
+      "O",
+      "O",
+      "L",
+      "G"
+    ],
+    [
+      "Y",
+      "T",
+      "F",
+      "W",
+      "O",
+      "L",
+      "L",
+      "O",
+      "H",
+      "C"
+    ],
+    [
+      "U",
+      "P",
+      "U",
+      "N",
+      "D",
+      "P",
+      "M",
+      "K",
+      "Y",
+      "D"
+    ]
+  ],
+  "words": [
+    {
+      "word": "BOARD",
+      "gloss": "A flat piece of wood; also to get on a ship.",
+      "path": [
+        {
+          "r": 1,
+          "c": 9
+        },
+        {
+          "r": 2,
+          "c": 9
+        },
+        {
+          "r": 3,
+          "c": 9
+        },
+        {
+          "r": 4,
+          "c": 9
+        },
+        {
+          "r": 5,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "GALAXY",
+      "gloss": "A system of stars.",
+      "path": [
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 5,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 2
+        },
+        {
+          "r": 7,
+          "c": 1
+        },
+        {
+          "r": 8,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "GLOOM",
+      "gloss": "Partial darkness.",
+      "path": [
+        {
+          "r": 7,
+          "c": 9
+        },
+        {
+          "r": 7,
+          "c": 8
+        },
+        {
+          "r": 7,
+          "c": 7
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 7,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "HOLLOW",
+      "gloss": "An empty space inside.",
+      "path": [
+        {
+          "r": 8,
+          "c": 8
+        },
+        {
+          "r": 8,
+          "c": 7
+        },
+        {
+          "r": 8,
+          "c": 6
+        },
+        {
+          "r": 8,
+          "c": 5
+        },
+        {
+          "r": 8,
+          "c": 4
+        },
+        {
+          "r": 8,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "STROLL",
+      "gloss": "A leisurely walk.",
+      "path": [
+        {
+          "r": 0,
+          "c": 4
+        },
+        {
+          "r": 0,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 6
+        },
+        {
+          "r": 0,
+          "c": 7
+        },
+        {
+          "r": 0,
+          "c": 8
+        },
+        {
+          "r": 0,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "TAVERN",
+      "gloss": "An inn or public house.",
+      "path": [
+        {
+          "r": 6,
+          "c": 0
+        },
+        {
+          "r": 5,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 1,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "TOWER",
+      "gloss": "A tall narrow structure.",
+      "path": [
+        {
+          "r": 1,
+          "c": 7
+        },
+        {
+          "r": 2,
+          "c": 7
+        },
+        {
+          "r": 3,
+          "c": 7
+        },
+        {
+          "r": 4,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 7
+        }
+      ]
+    },
+    {
+      "word": "TURF",
+      "gloss": "A layer of grass and soil.",
+      "path": [
+        {
+          "r": 8,
+          "c": 1
+        },
+        {
+          "r": 7,
+          "c": 2
+        },
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 5,
+          "c": 4
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-11-28T18:37:15.442Z"
+}
