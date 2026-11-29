@@ -1,0 +1,345 @@
+{
+  "id": "nature-2027-04-27",
+  "playDate": "2027-04-27",
+  "pack": "nature",
+  "series": "nature",
+  "theme": "nature",
+  "title": "Nature Series",
+  "description": "Trees, weather, wildlife, and outdoor words — a calm themed daily series.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "F",
+      "J",
+      "T",
+      "O",
+      "O",
+      "R",
+      "N",
+      "P",
+      "Q",
+      "M"
+    ],
+    [
+      "R",
+      "P",
+      "X",
+      "Y",
+      "A",
+      "O",
+      "P",
+      "L",
+      "Z",
+      "F"
+    ],
+    [
+      "K",
+      "E",
+      "A",
+      "L",
+      "M",
+      "B",
+      "Y",
+      "O",
+      "C",
+      "N"
+    ],
+    [
+      "E",
+      "J",
+      "D",
+      "L",
+      "P",
+      "L",
+      "E",
+      "L",
+      "A",
+      "E"
+    ],
+    [
+      "K",
+      "G",
+      "A",
+      "L",
+      "O",
+      "W",
+      "P",
+      "A",
+      "I",
+      "J"
+    ],
+    [
+      "E",
+      "S",
+      "S",
+      "O",
+      "U",
+      "R",
+      "A",
+      "P",
+      "K",
+      "L"
+    ],
+    [
+      "L",
+      "C",
+      "H",
+      "J",
+      "I",
+      "O",
+      "V",
+      "O",
+      "K",
+      "D"
+    ],
+    [
+      "P",
+      "C",
+      "V",
+      "H",
+      "W",
+      "W",
+      "B",
+      "B",
+      "N",
+      "Z"
+    ],
+    [
+      "S",
+      "I",
+      "C",
+      "X",
+      "Q",
+      "E",
+      "Y",
+      "U",
+      "K",
+      "M"
+    ],
+    [
+      "M",
+      "B",
+      "N",
+      "M",
+      "D",
+      "X",
+      "X",
+      "F",
+      "Z",
+      "E"
+    ]
+  ],
+  "words": [
+    {
+      "word": "BEAK",
+      "gloss": "A bird’s bill.",
+      "path": [
+        {
+          "r": 2,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "BOULDER",
+      "gloss": "A large rock.",
+      "path": [
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 6,
+          "c": 5
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 3
+        },
+        {
+          "r": 3,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 1,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "CHIRP",
+      "gloss": "A short high bird sound.",
+      "path": [
+        {
+          "r": 8,
+          "c": 2
+        },
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 4
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "KELP",
+      "gloss": "A large brown seaweed.",
+      "path": [
+        {
+          "r": 4,
+          "c": 0
+        },
+        {
+          "r": 5,
+          "c": 0
+        },
+        {
+          "r": 6,
+          "c": 0
+        },
+        {
+          "r": 7,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "LILY",
+      "gloss": "A plant with large showy flowers.",
+      "path": [
+        {
+          "r": 5,
+          "c": 9
+        },
+        {
+          "r": 4,
+          "c": 8
+        },
+        {
+          "r": 3,
+          "c": 7
+        },
+        {
+          "r": 2,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "ROOT",
+      "gloss": "The underground part of a plant.",
+      "path": [
+        {
+          "r": 0,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 4
+        },
+        {
+          "r": 0,
+          "c": 3
+        },
+        {
+          "r": 0,
+          "c": 2
+        }
+      ]
+    },
+    {
+      "word": "SALMON",
+      "gloss": "A fish that migrates from sea to river.",
+      "path": [
+        {
+          "r": 5,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "SCHOOL",
+      "gloss": "A group of fish swimming together.",
+      "path": [
+        {
+          "r": 8,
+          "c": 0
+        },
+        {
+          "r": 7,
+          "c": 1
+        },
+        {
+          "r": 6,
+          "c": 2
+        },
+        {
+          "r": 5,
+          "c": 3
+        },
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 5
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-11-29T18:57:47.541Z"
+}
