@@ -1,0 +1,345 @@
+{
+  "id": "daily-2027-04-28",
+  "playDate": "2027-04-28",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "T",
+      "Q",
+      "W",
+      "L",
+      "X",
+      "H",
+      "I",
+      "F",
+      "Z",
+      "N"
+    ],
+    [
+      "L",
+      "E",
+      "H",
+      "R",
+      "O",
+      "Z",
+      "A",
+      "R",
+      "T",
+      "E"
+    ],
+    [
+      "S",
+      "Q",
+      "A",
+      "F",
+      "E",
+      "S",
+      "Q",
+      "U",
+      "N",
+      "E"
+    ],
+    [
+      "K",
+      "M",
+      "H",
+      "C",
+      "Z",
+      "W",
+      "J",
+      "Y",
+      "A",
+      "D"
+    ],
+    [
+      "J",
+      "S",
+      "P",
+      "T",
+      "H",
+      "M",
+      "M",
+      "E",
+      "I",
+      "L"
+    ],
+    [
+      "E",
+      "H",
+      "T",
+      "S",
+      "E",
+      "F",
+      "U",
+      "L",
+      "G",
+      "E"
+    ],
+    [
+      "S",
+      "B",
+      "N",
+      "L",
+      "F",
+      "R",
+      "A",
+      "K",
+      "T",
+      "R"
+    ],
+    [
+      "X",
+      "E",
+      "Y",
+      "I",
+      "U",
+      "I",
+      "B",
+      "P",
+      "G",
+      "S"
+    ],
+    [
+      "M",
+      "X",
+      "K",
+      "D",
+      "D",
+      "C",
+      "M",
+      "U",
+      "T",
+      "Y"
+    ],
+    [
+      "O",
+      "S",
+      "H",
+      "O",
+      "N",
+      "O",
+      "R",
+      "W",
+      "A",
+      "K"
+    ]
+  ],
+  "words": [
+    {
+      "word": "DIAL",
+      "gloss": "A face with a pointer for measurement.",
+      "path": [
+        {
+          "r": 8,
+          "c": 4
+        },
+        {
+          "r": 7,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 7
+        }
+      ]
+    },
+    {
+      "word": "GIANT",
+      "gloss": "Extremely large.",
+      "path": [
+        {
+          "r": 5,
+          "c": 8
+        },
+        {
+          "r": 4,
+          "c": 8
+        },
+        {
+          "r": 3,
+          "c": 8
+        },
+        {
+          "r": 2,
+          "c": 8
+        },
+        {
+          "r": 1,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "HONOR",
+      "gloss": "High respect; also to show respect.",
+      "path": [
+        {
+          "r": 9,
+          "c": 2
+        },
+        {
+          "r": 9,
+          "c": 3
+        },
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "NEEDLE",
+      "gloss": "A thin tool used for sewing.",
+      "path": [
+        {
+          "r": 0,
+          "c": 9
+        },
+        {
+          "r": 1,
+          "c": 9
+        },
+        {
+          "r": 2,
+          "c": 9
+        },
+        {
+          "r": 3,
+          "c": 9
+        },
+        {
+          "r": 4,
+          "c": 9
+        },
+        {
+          "r": 5,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "RAZOR",
+      "gloss": "A tool with a sharp blade for shaving.",
+      "path": [
+        {
+          "r": 1,
+          "c": 7
+        },
+        {
+          "r": 1,
+          "c": 6
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 1,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "SKIFF",
+      "gloss": "A small light boat.",
+      "path": [
+        {
+          "r": 9,
+          "c": 1
+        },
+        {
+          "r": 8,
+          "c": 2
+        },
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 4
+        },
+        {
+          "r": 5,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "TEACH",
+      "gloss": "To help someone learn.",
+      "path": [
+        {
+          "r": 0,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 4,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "XYLEM",
+      "gloss": "Plant tissue that carries water.",
+      "path": [
+        {
+          "r": 8,
+          "c": 1
+        },
+        {
+          "r": 7,
+          "c": 2
+        },
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 5
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-11-30T23:51:32.453Z"
+}
