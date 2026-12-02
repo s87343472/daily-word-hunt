@@ -1,0 +1,365 @@
+{
+  "id": "nature-2027-04-29",
+  "playDate": "2027-04-29",
+  "pack": "nature",
+  "series": "nature",
+  "theme": "nature",
+  "title": "Nature Series",
+  "description": "Trees, weather, wildlife, and outdoor words — a calm themed daily series.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "L",
+      "S",
+      "Z",
+      "G",
+      "U",
+      "F",
+      "L",
+      "K",
+      "F",
+      "F"
+    ],
+    [
+      "R",
+      "Y",
+      "R",
+      "G",
+      "F",
+      "A",
+      "M",
+      "N",
+      "R",
+      "C"
+    ],
+    [
+      "S",
+      "Z",
+      "G",
+      "X",
+      "F",
+      "R",
+      "L",
+      "Q",
+      "L",
+      "O"
+    ],
+    [
+      "P",
+      "S",
+      "L",
+      "A",
+      "Q",
+      "F",
+      "M",
+      "D",
+      "V",
+      "M"
+    ],
+    [
+      "R",
+      "T",
+      "A",
+      "K",
+      "M",
+      "O",
+      "S",
+      "S",
+      "V",
+      "P"
+    ],
+    [
+      "I",
+      "O",
+      "C",
+      "L",
+      "N",
+      "D",
+      "R",
+      "E",
+      "H",
+      "O"
+    ],
+    [
+      "N",
+      "N",
+      "I",
+      "J",
+      "M",
+      "P",
+      "O",
+      "W",
+      "X",
+      "S"
+    ],
+    [
+      "G",
+      "E",
+      "E",
+      "L",
+      "Z",
+      "M",
+      "S",
+      "O",
+      "F",
+      "T"
+    ],
+    [
+      "C",
+      "W",
+      "R",
+      "Z",
+      "E",
+      "A",
+      "G",
+      "L",
+      "E",
+      "L"
+    ],
+    [
+      "X",
+      "W",
+      "F",
+      "T",
+      "N",
+      "E",
+      "R",
+      "R",
+      "U",
+      "C"
+    ]
+  ],
+  "words": [
+    {
+      "word": "COMPOST",
+      "gloss": "Decayed organic matter used as fertilizer.",
+      "path": [
+        {
+          "r": 1,
+          "c": 9
+        },
+        {
+          "r": 2,
+          "c": 9
+        },
+        {
+          "r": 3,
+          "c": 9
+        },
+        {
+          "r": 4,
+          "c": 9
+        },
+        {
+          "r": 5,
+          "c": 9
+        },
+        {
+          "r": 6,
+          "c": 9
+        },
+        {
+          "r": 7,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "CURRENT",
+      "gloss": "A continuous flow of water or air.",
+      "path": [
+        {
+          "r": 9,
+          "c": 9
+        },
+        {
+          "r": 9,
+          "c": 8
+        },
+        {
+          "r": 9,
+          "c": 7
+        },
+        {
+          "r": 9,
+          "c": 6
+        },
+        {
+          "r": 9,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "EAGLE",
+      "gloss": "A large bird of prey.",
+      "path": [
+        {
+          "r": 8,
+          "c": 4
+        },
+        {
+          "r": 8,
+          "c": 5
+        },
+        {
+          "r": 8,
+          "c": 6
+        },
+        {
+          "r": 8,
+          "c": 7
+        },
+        {
+          "r": 8,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "GLACIER",
+      "gloss": "A large slow-moving mass of ice.",
+      "path": [
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 2
+        },
+        {
+          "r": 4,
+          "c": 2
+        },
+        {
+          "r": 5,
+          "c": 2
+        },
+        {
+          "r": 6,
+          "c": 2
+        },
+        {
+          "r": 7,
+          "c": 2
+        },
+        {
+          "r": 8,
+          "c": 2
+        }
+      ]
+    },
+    {
+      "word": "HERD",
+      "gloss": "A large group of animals.",
+      "path": [
+        {
+          "r": 5,
+          "c": 8
+        },
+        {
+          "r": 5,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "MOSS",
+      "gloss": "A small green plant growing in clumps.",
+      "path": [
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 7
+        }
+      ]
+    },
+    {
+      "word": "SPRING",
+      "gloss": "The season after winter.",
+      "path": [
+        {
+          "r": 2,
+          "c": 0
+        },
+        {
+          "r": 3,
+          "c": 0
+        },
+        {
+          "r": 4,
+          "c": 0
+        },
+        {
+          "r": 5,
+          "c": 0
+        },
+        {
+          "r": 6,
+          "c": 0
+        },
+        {
+          "r": 7,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "STONE",
+      "gloss": "Hard mineral matter from the earth.",
+      "path": [
+        {
+          "r": 3,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 1
+        },
+        {
+          "r": 5,
+          "c": 1
+        },
+        {
+          "r": 6,
+          "c": 1
+        },
+        {
+          "r": 7,
+          "c": 1
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-02T08:23:33.009Z"
+}

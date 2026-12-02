@@ -1,0 +1,353 @@
+{
+  "id": "daily-2027-04-29",
+  "playDate": "2027-04-29",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "U",
+      "Z",
+      "V",
+      "I",
+      "N",
+      "O",
+      "B",
+      "H",
+      "O",
+      "G"
+    ],
+    [
+      "X",
+      "R",
+      "I",
+      "F",
+      "Q",
+      "T",
+      "R",
+      "Y",
+      "R",
+      "R"
+    ],
+    [
+      "M",
+      "W",
+      "H",
+      "D",
+      "E",
+      "T",
+      "G",
+      "B",
+      "B",
+      "C"
+    ],
+    [
+      "F",
+      "T",
+      "I",
+      "L",
+      "L",
+      "E",
+      "R",
+      "V",
+      "I",
+      "I"
+    ],
+    [
+      "Q",
+      "R",
+      "A",
+      "P",
+      "I",
+      "R",
+      "Q",
+      "M",
+      "T",
+      "R"
+    ],
+    [
+      "F",
+      "N",
+      "O",
+      "M",
+      "T",
+      "A",
+      "B",
+      "L",
+      "E",
+      "T"
+    ],
+    [
+      "T",
+      "H",
+      "P",
+      "M",
+      "A",
+      "O",
+      "K",
+      "T",
+      "K",
+      "I"
+    ],
+    [
+      "P",
+      "B",
+      "W",
+      "F",
+      "R",
+      "E",
+      "B",
+      "H",
+      "J",
+      "X"
+    ],
+    [
+      "E",
+      "N",
+      "A",
+      "R",
+      "C",
+      "A",
+      "L",
+      "M",
+      "Y",
+      "V"
+    ],
+    [
+      "T",
+      "H",
+      "O",
+      "R",
+      "S",
+      "E",
+      "X",
+      "G",
+      "G",
+      "B"
+    ]
+  ],
+  "words": [
+    {
+      "word": "ARMOR",
+      "gloss": "Protective covering in battle.",
+      "path": [
+        {
+          "r": 8,
+          "c": 5
+        },
+        {
+          "r": 7,
+          "c": 4
+        },
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 5,
+          "c": 2
+        },
+        {
+          "r": 4,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "CRANE",
+      "gloss": "A tall wading bird; also a lifting machine.",
+      "path": [
+        {
+          "r": 8,
+          "c": 4
+        },
+        {
+          "r": 8,
+          "c": 3
+        },
+        {
+          "r": 8,
+          "c": 2
+        },
+        {
+          "r": 8,
+          "c": 1
+        },
+        {
+          "r": 8,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "GLEAM",
+      "gloss": "A brief flash of light.",
+      "path": [
+        {
+          "r": 9,
+          "c": 7
+        },
+        {
+          "r": 8,
+          "c": 6
+        },
+        {
+          "r": 7,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 4
+        },
+        {
+          "r": 5,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "HORSE",
+      "gloss": "A large four-legged animal people ride.",
+      "path": [
+        {
+          "r": 9,
+          "c": 1
+        },
+        {
+          "r": 9,
+          "c": 2
+        },
+        {
+          "r": 9,
+          "c": 3
+        },
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "ORBIT",
+      "gloss": "The path of one body around another.",
+      "path": [
+        {
+          "r": 0,
+          "c": 8
+        },
+        {
+          "r": 1,
+          "c": 8
+        },
+        {
+          "r": 2,
+          "c": 8
+        },
+        {
+          "r": 3,
+          "c": 8
+        },
+        {
+          "r": 4,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "OTTER",
+      "gloss": "A playful aquatic mammal.",
+      "path": [
+        {
+          "r": 0,
+          "c": 5
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 2,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "TABLET",
+      "gloss": "A flat slab; also a pill.",
+      "path": [
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 5,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 8
+        },
+        {
+          "r": 5,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "TILLER",
+      "gloss": "A lever for steering a boat.",
+      "path": [
+        {
+          "r": 3,
+          "c": 1
+        },
+        {
+          "r": 3,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 3,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 6
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-02T08:23:33.001Z"
+}
