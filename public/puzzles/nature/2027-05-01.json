@@ -1,0 +1,373 @@
+{
+  "id": "nature-2027-05-01",
+  "playDate": "2027-05-01",
+  "pack": "nature",
+  "series": "nature",
+  "theme": "nature",
+  "title": "Nature Series",
+  "description": "Trees, weather, wildlife, and outdoor words — a calm themed daily series.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "T",
+      "W",
+      "I",
+      "G",
+      "O",
+      "T",
+      "Z",
+      "S",
+      "L",
+      "E"
+    ],
+    [
+      "G",
+      "K",
+      "D",
+      "O",
+      "F",
+      "U",
+      "K",
+      "L",
+      "T",
+      "R"
+    ],
+    [
+      "L",
+      "G",
+      "Z",
+      "D",
+      "P",
+      "C",
+      "A",
+      "I",
+      "Y",
+      "A"
+    ],
+    [
+      "D",
+      "Y",
+      "M",
+      "K",
+      "W",
+      "F",
+      "N",
+      "M",
+      "S",
+      "I"
+    ],
+    [
+      "S",
+      "U",
+      "C",
+      "Q",
+      "R",
+      "A",
+      "M",
+      "G",
+      "F",
+      "N"
+    ],
+    [
+      "R",
+      "Q",
+      "B",
+      "E",
+      "R",
+      "O",
+      "O",
+      "C",
+      "C",
+      "B"
+    ],
+    [
+      "W",
+      "D",
+      "T",
+      "G",
+      "S",
+      "U",
+      "T",
+      "A",
+      "B",
+      "O"
+    ],
+    [
+      "U",
+      "A",
+      "V",
+      "S",
+      "M",
+      "Y",
+      "L",
+      "Z",
+      "K",
+      "W"
+    ],
+    [
+      "W",
+      "L",
+      "Y",
+      "F",
+      "Y",
+      "F",
+      "E",
+      "X",
+      "J",
+      "A"
+    ],
+    [
+      "N",
+      "I",
+      "G",
+      "H",
+      "T",
+      "F",
+      "A",
+      "L",
+      "L",
+      "G"
+    ]
+  ],
+  "words": [
+    {
+      "word": "BUD",
+      "gloss": "A compact growth that becomes a leaf or flower.",
+      "path": [
+        {
+          "r": 5,
+          "c": 2
+        },
+        {
+          "r": 4,
+          "c": 1
+        },
+        {
+          "r": 3,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "GRANITE",
+      "gloss": "A hard igneous rock.",
+      "path": [
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 2,
+          "c": 7
+        },
+        {
+          "r": 1,
+          "c": 8
+        },
+        {
+          "r": 0,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "MOSSY",
+      "gloss": "Covered with moss.",
+      "path": [
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 4
+        },
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 8,
+          "c": 2
+        }
+      ]
+    },
+    {
+      "word": "NIGHTFALL",
+      "gloss": "The coming of night.",
+      "path": [
+        {
+          "r": 9,
+          "c": 0
+        },
+        {
+          "r": 9,
+          "c": 1
+        },
+        {
+          "r": 9,
+          "c": 2
+        },
+        {
+          "r": 9,
+          "c": 3
+        },
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 6
+        },
+        {
+          "r": 9,
+          "c": 7
+        },
+        {
+          "r": 9,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "OAK",
+      "gloss": "A sturdy hardwood tree.",
+      "path": [
+        {
+          "r": 5,
+          "c": 6
+        },
+        {
+          "r": 6,
+          "c": 7
+        },
+        {
+          "r": 7,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "RAINBOW",
+      "gloss": "An arc of colors in the sky after rain.",
+      "path": [
+        {
+          "r": 1,
+          "c": 9
+        },
+        {
+          "r": 2,
+          "c": 9
+        },
+        {
+          "r": 3,
+          "c": 9
+        },
+        {
+          "r": 4,
+          "c": 9
+        },
+        {
+          "r": 5,
+          "c": 9
+        },
+        {
+          "r": 6,
+          "c": 9
+        },
+        {
+          "r": 7,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "TWIG",
+      "gloss": "A small thin branch.",
+      "path": [
+        {
+          "r": 0,
+          "c": 0
+        },
+        {
+          "r": 0,
+          "c": 1
+        },
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 0,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "WATERFALL",
+      "gloss": "Water falling from a height.",
+      "path": [
+        {
+          "r": 8,
+          "c": 0
+        },
+        {
+          "r": 7,
+          "c": 1
+        },
+        {
+          "r": 6,
+          "c": 2
+        },
+        {
+          "r": 5,
+          "c": 3
+        },
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 2,
+          "c": 6
+        },
+        {
+          "r": 1,
+          "c": 7
+        },
+        {
+          "r": 0,
+          "c": 8
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-03T13:02:13.855Z"
+}

@@ -1,0 +1,421 @@
+{
+  "id": "cities-2027-05-01",
+  "playDate": "2027-05-01",
+  "pack": "cities",
+  "series": "cities",
+  "theme": "places",
+  "title": "Cities & Places",
+  "description": "Streets, landmarks, and travel vocabulary for place lovers.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "T",
+      "E",
+      "T",
+      "O",
+      "U",
+      "R",
+      "I",
+      "S",
+      "T",
+      "U"
+    ],
+    [
+      "E",
+      "X",
+      "P",
+      "E",
+      "D",
+      "I",
+      "T",
+      "I",
+      "O",
+      "N"
+    ],
+    [
+      "K",
+      "L",
+      "U",
+      "R",
+      "L",
+      "Y",
+      "M",
+      "V",
+      "E",
+      "S"
+    ],
+    [
+      "C",
+      "X",
+      "C",
+      "S",
+      "L",
+      "D",
+      "K",
+      "T",
+      "M",
+      "U"
+    ],
+    [
+      "I",
+      "U",
+      "B",
+      "J",
+      "M",
+      "O",
+      "U",
+      "M",
+      "V",
+      "B"
+    ],
+    [
+      "T",
+      "U",
+      "B",
+      "I",
+      "T",
+      "M",
+      "C",
+      "R",
+      "O",
+      "U"
+    ],
+    [
+      "S",
+      "T",
+      "N",
+      "E",
+      "M",
+      "E",
+      "S",
+      "A",
+      "B",
+      "R"
+    ],
+    [
+      "F",
+      "V",
+      "W",
+      "O",
+      "F",
+      "M",
+      "H",
+      "E",
+      "L",
+      "B"
+    ],
+    [
+      "R",
+      "S",
+      "C",
+      "L",
+      "Q",
+      "O",
+      "E",
+      "Q",
+      "S",
+      "M"
+    ],
+    [
+      "L",
+      "I",
+      "G",
+      "H",
+      "T",
+      "H",
+      "O",
+      "U",
+      "S",
+      "E"
+    ]
+  ],
+  "words": [
+    {
+      "word": "BASEMENT",
+      "gloss": "The floor of a building below ground.",
+      "path": [
+        {
+          "r": 6,
+          "c": 8
+        },
+        {
+          "r": 6,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 6
+        },
+        {
+          "r": 6,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 4
+        },
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 2
+        },
+        {
+          "r": 6,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "COMMUTE",
+      "gloss": "Regular travel between home and work.",
+      "path": [
+        {
+          "r": 8,
+          "c": 2
+        },
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 4
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 3,
+          "c": 7
+        },
+        {
+          "r": 2,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "EXPEDITION",
+      "gloss": "A journey for a specific purpose.",
+      "path": [
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 1
+        },
+        {
+          "r": 1,
+          "c": 2
+        },
+        {
+          "r": 1,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 1,
+          "c": 6
+        },
+        {
+          "r": 1,
+          "c": 7
+        },
+        {
+          "r": 1,
+          "c": 8
+        },
+        {
+          "r": 1,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "LIGHTHOUSE",
+      "gloss": "A tower with a light to guide ships.",
+      "path": [
+        {
+          "r": 9,
+          "c": 0
+        },
+        {
+          "r": 9,
+          "c": 1
+        },
+        {
+          "r": 9,
+          "c": 2
+        },
+        {
+          "r": 9,
+          "c": 3
+        },
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 6
+        },
+        {
+          "r": 9,
+          "c": 7
+        },
+        {
+          "r": 9,
+          "c": 8
+        },
+        {
+          "r": 9,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "LOCAL",
+      "gloss": "A person who lives in an area.",
+      "path": [
+        {
+          "r": 3,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 5,
+          "c": 6
+        },
+        {
+          "r": 6,
+          "c": 7
+        },
+        {
+          "r": 7,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "SUBURB",
+      "gloss": "A residential area on the edge of a city.",
+      "path": [
+        {
+          "r": 2,
+          "c": 9
+        },
+        {
+          "r": 3,
+          "c": 9
+        },
+        {
+          "r": 4,
+          "c": 9
+        },
+        {
+          "r": 5,
+          "c": 9
+        },
+        {
+          "r": 6,
+          "c": 9
+        },
+        {
+          "r": 7,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "TICKET",
+      "gloss": "A pass for travel or entry.",
+      "path": [
+        {
+          "r": 5,
+          "c": 0
+        },
+        {
+          "r": 4,
+          "c": 0
+        },
+        {
+          "r": 3,
+          "c": 0
+        },
+        {
+          "r": 2,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 0,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "TOURIST",
+      "gloss": "A person visiting a place for pleasure.",
+      "path": [
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 0,
+          "c": 3
+        },
+        {
+          "r": 0,
+          "c": 4
+        },
+        {
+          "r": 0,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 6
+        },
+        {
+          "r": 0,
+          "c": 7
+        },
+        {
+          "r": 0,
+          "c": 8
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-03T13:02:13.864Z"
+}

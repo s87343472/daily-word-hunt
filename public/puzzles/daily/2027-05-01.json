@@ -1,0 +1,353 @@
+{
+  "id": "daily-2027-05-01",
+  "playDate": "2027-05-01",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "L",
+      "L",
+      "W",
+      "J",
+      "B",
+      "N",
+      "G",
+      "E",
+      "R",
+      "Q"
+    ],
+    [
+      "Z",
+      "X",
+      "K",
+      "Z",
+      "E",
+      "N",
+      "G",
+      "B",
+      "Z",
+      "J"
+    ],
+    [
+      "K",
+      "Y",
+      "J",
+      "R",
+      "I",
+      "A",
+      "E",
+      "A",
+      "X",
+      "R"
+    ],
+    [
+      "Z",
+      "T",
+      "W",
+      "R",
+      "M",
+      "T",
+      "G",
+      "V",
+      "D",
+      "I"
+    ],
+    [
+      "C",
+      "F",
+      "T",
+      "U",
+      "N",
+      "M",
+      "D",
+      "G",
+      "E",
+      "W"
+    ],
+    [
+      "A",
+      "S",
+      "L",
+      "I",
+      "N",
+      "D",
+      "E",
+      "N",
+      "C",
+      "H"
+    ],
+    [
+      "N",
+      "P",
+      "U",
+      "D",
+      "D",
+      "E",
+      "R",
+      "E",
+      "V",
+      "C"
+    ],
+    [
+      "V",
+      "R",
+      "V",
+      "E",
+      "T",
+      "N",
+      "V",
+      "W",
+      "M",
+      "N"
+    ],
+    [
+      "A",
+      "Y",
+      "E",
+      "K",
+      "O",
+      "Y",
+      "F",
+      "I",
+      "K",
+      "O"
+    ],
+    [
+      "S",
+      "U",
+      "X",
+      "C",
+      "Z",
+      "L",
+      "N",
+      "W",
+      "T",
+      "L"
+    ]
+  ],
+  "words": [
+    {
+      "word": "CANVAS",
+      "gloss": "Strong cloth used for painting or sails.",
+      "path": [
+        {
+          "r": 4,
+          "c": 0
+        },
+        {
+          "r": 5,
+          "c": 0
+        },
+        {
+          "r": 6,
+          "c": 0
+        },
+        {
+          "r": 7,
+          "c": 0
+        },
+        {
+          "r": 8,
+          "c": 0
+        },
+        {
+          "r": 9,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "EDGE",
+      "gloss": "The outside limit of an object.",
+      "path": [
+        {
+          "r": 5,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 2,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "LINDEN",
+      "gloss": "A deciduous tree with heart-shaped leaves.",
+      "path": [
+        {
+          "r": 5,
+          "c": 2
+        },
+        {
+          "r": 5,
+          "c": 3
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 5,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 7
+        }
+      ]
+    },
+    {
+      "word": "PLUMAGE",
+      "gloss": "A bird’s feathers.",
+      "path": [
+        {
+          "r": 6,
+          "c": 1
+        },
+        {
+          "r": 5,
+          "c": 2
+        },
+        {
+          "r": 4,
+          "c": 3
+        },
+        {
+          "r": 3,
+          "c": 4
+        },
+        {
+          "r": 2,
+          "c": 5
+        },
+        {
+          "r": 1,
+          "c": 6
+        },
+        {
+          "r": 0,
+          "c": 7
+        }
+      ]
+    },
+    {
+      "word": "STRING",
+      "gloss": "A thin cord.",
+      "path": [
+        {
+          "r": 5,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "UDDER",
+      "gloss": "The milk organ of a cow.",
+      "path": [
+        {
+          "r": 6,
+          "c": 2
+        },
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 4
+        },
+        {
+          "r": 6,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "WREN",
+      "gloss": "A small brown songbird.",
+      "path": [
+        {
+          "r": 3,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 0,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "YOKE",
+      "gloss": "A wooden bar joining draft animals.",
+      "path": [
+        {
+          "r": 8,
+          "c": 5
+        },
+        {
+          "r": 8,
+          "c": 4
+        },
+        {
+          "r": 8,
+          "c": 3
+        },
+        {
+          "r": 8,
+          "c": 2
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-03T13:02:13.848Z"
+}
