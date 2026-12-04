@@ -1,0 +1,341 @@
+{
+  "id": "daily-2027-05-02",
+  "playDate": "2027-05-02",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "T",
+      "C",
+      "J",
+      "J",
+      "J",
+      "H",
+      "T",
+      "V",
+      "L",
+      "X"
+    ],
+    [
+      "V",
+      "T",
+      "U",
+      "U",
+      "N",
+      "R",
+      "S",
+      "N",
+      "G",
+      "N"
+    ],
+    [
+      "U",
+      "A",
+      "R",
+      "J",
+      "U",
+      "A",
+      "N",
+      "E",
+      "W",
+      "T"
+    ],
+    [
+      "H",
+      "R",
+      "H",
+      "T",
+      "Y",
+      "C",
+      "P",
+      "U",
+      "R",
+      "G"
+    ],
+    [
+      "C",
+      "T",
+      "H",
+      "T",
+      "X",
+      "B",
+      "H",
+      "K",
+      "V",
+      "F"
+    ],
+    [
+      "S",
+      "L",
+      "F",
+      "O",
+      "E",
+      "K",
+      "F",
+      "I",
+      "I",
+      "S"
+    ],
+    [
+      "O",
+      "N",
+      "R",
+      "E",
+      "S",
+      "T",
+      "T",
+      "W",
+      "L",
+      "N"
+    ],
+    [
+      "U",
+      "O",
+      "C",
+      "N",
+      "X",
+      "I",
+      "C",
+      "E",
+      "V",
+      "L"
+    ],
+    [
+      "T",
+      "B",
+      "M",
+      "I",
+      "Y",
+      "N",
+      "E",
+      "I",
+      "G",
+      "I"
+    ],
+    [
+      "H",
+      "K",
+      "Q",
+      "G",
+      "H",
+      "T",
+      "C",
+      "J",
+      "M",
+      "L"
+    ]
+  ],
+  "words": [
+    {
+      "word": "CHILL",
+      "gloss": "A feeling of cold.",
+      "path": [
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 8
+        },
+        {
+          "r": 7,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "FRESH",
+      "gloss": "New, clean, or recently made.",
+      "path": [
+        {
+          "r": 4,
+          "c": 9
+        },
+        {
+          "r": 3,
+          "c": 8
+        },
+        {
+          "r": 2,
+          "c": 7
+        },
+        {
+          "r": 1,
+          "c": 6
+        },
+        {
+          "r": 0,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "NAPKIN",
+      "gloss": "A piece of cloth or paper for wiping hands.",
+      "path": [
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 2,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 8
+        },
+        {
+          "r": 6,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "REST",
+      "gloss": "To stop work and relax.",
+      "path": [
+        {
+          "r": 6,
+          "c": 2
+        },
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 4
+        },
+        {
+          "r": 6,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "SLEET",
+      "gloss": "Icy rain.",
+      "path": [
+        {
+          "r": 5,
+          "c": 9
+        },
+        {
+          "r": 6,
+          "c": 8
+        },
+        {
+          "r": 7,
+          "c": 7
+        },
+        {
+          "r": 8,
+          "c": 6
+        },
+        {
+          "r": 9,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "SOUTH",
+      "gloss": "The direction opposite north.",
+      "path": [
+        {
+          "r": 5,
+          "c": 0
+        },
+        {
+          "r": 6,
+          "c": 0
+        },
+        {
+          "r": 7,
+          "c": 0
+        },
+        {
+          "r": 8,
+          "c": 0
+        },
+        {
+          "r": 9,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "TART",
+      "gloss": "A pastry with a filling; also sharp-tasting.",
+      "path": [
+        {
+          "r": 1,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 3,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "TRUTH",
+      "gloss": "That which is true or real.",
+      "path": [
+        {
+          "r": 0,
+          "c": 6
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 4,
+          "c": 2
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-04T19:31:54.731Z"
+}

@@ -1,0 +1,460 @@
+{
+  "id": "history-2027-05-02",
+  "playDate": "2027-05-02",
+  "pack": "history",
+  "series": "history",
+  "theme": "history",
+  "title": "History Series",
+  "description": "Empires, inventions, and eras — general history vocabulary for daily word search.",
+  "rows": 11,
+  "cols": 11,
+  "grid": [
+    [
+      "A",
+      "U",
+      "A",
+      "M",
+      "E",
+      "N",
+      "D",
+      "M",
+      "E",
+      "N",
+      "T"
+    ],
+    [
+      "N",
+      "T",
+      "T",
+      "C",
+      "U",
+      "R",
+      "R",
+      "E",
+      "N",
+      "C",
+      "Y"
+    ],
+    [
+      "C",
+      "H",
+      "B",
+      "A",
+      "E",
+      "N",
+      "U",
+      "V",
+      "T",
+      "K",
+      "Z"
+    ],
+    [
+      "E",
+      "V",
+      "F",
+      "T",
+      "E",
+      "K",
+      "Y",
+      "T",
+      "X",
+      "K",
+      "A"
+    ],
+    [
+      "S",
+      "J",
+      "R",
+      "A",
+      "K",
+      "R",
+      "N",
+      "X",
+      "L",
+      "F",
+      "P"
+    ],
+    [
+      "T",
+      "Z",
+      "D",
+      "P",
+      "U",
+      "P",
+      "S",
+      "O",
+      "J",
+      "U",
+      "V"
+    ],
+    [
+      "O",
+      "R",
+      "N",
+      "T",
+      "P",
+      "Y",
+      "L",
+      "V",
+      "U",
+      "M",
+      "C"
+    ],
+    [
+      "R",
+      "E",
+      "N",
+      "A",
+      "I",
+      "S",
+      "S",
+      "A",
+      "N",
+      "C",
+      "E"
+    ],
+    [
+      "Z",
+      "E",
+      "X",
+      "Q",
+      "Q",
+      "B",
+      "M",
+      "F",
+      "G",
+      "K",
+      "L"
+    ],
+    [
+      "C",
+      "V",
+      "A",
+      "I",
+      "Q",
+      "Z",
+      "F",
+      "X",
+      "N",
+      "U",
+      "M"
+    ],
+    [
+      "B",
+      "L",
+      "K",
+      "I",
+      "N",
+      "G",
+      "D",
+      "O",
+      "M",
+      "Q",
+      "E"
+    ]
+  ],
+  "words": [
+    {
+      "word": "AMENDMENT",
+      "gloss": "A formal change to a law or constitution.",
+      "path": [
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 0,
+          "c": 3
+        },
+        {
+          "r": 0,
+          "c": 4
+        },
+        {
+          "r": 0,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 6
+        },
+        {
+          "r": 0,
+          "c": 7
+        },
+        {
+          "r": 0,
+          "c": 8
+        },
+        {
+          "r": 0,
+          "c": 9
+        },
+        {
+          "r": 0,
+          "c": 10
+        }
+      ]
+    },
+    {
+      "word": "ANCESTOR",
+      "gloss": "A person from whom one is descended.",
+      "path": [
+        {
+          "r": 0,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 2,
+          "c": 0
+        },
+        {
+          "r": 3,
+          "c": 0
+        },
+        {
+          "r": 4,
+          "c": 0
+        },
+        {
+          "r": 5,
+          "c": 0
+        },
+        {
+          "r": 6,
+          "c": 0
+        },
+        {
+          "r": 7,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "CENTURY",
+      "gloss": "A period of one hundred years.",
+      "path": [
+        {
+          "r": 9,
+          "c": 0
+        },
+        {
+          "r": 8,
+          "c": 1
+        },
+        {
+          "r": 7,
+          "c": 2
+        },
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "CULTURE",
+      "gloss": "Shared customs and arts of a people.",
+      "path": [
+        {
+          "r": 6,
+          "c": 10
+        },
+        {
+          "r": 5,
+          "c": 9
+        },
+        {
+          "r": 4,
+          "c": 8
+        },
+        {
+          "r": 3,
+          "c": 7
+        },
+        {
+          "r": 2,
+          "c": 6
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "CURRENCY",
+      "gloss": "A system of money.",
+      "path": [
+        {
+          "r": 1,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 1,
+          "c": 6
+        },
+        {
+          "r": 1,
+          "c": 7
+        },
+        {
+          "r": 1,
+          "c": 8
+        },
+        {
+          "r": 1,
+          "c": 9
+        },
+        {
+          "r": 1,
+          "c": 10
+        }
+      ]
+    },
+    {
+      "word": "KINGDOM",
+      "gloss": "A country ruled by a king or queen.",
+      "path": [
+        {
+          "r": 10,
+          "c": 2
+        },
+        {
+          "r": 10,
+          "c": 3
+        },
+        {
+          "r": 10,
+          "c": 4
+        },
+        {
+          "r": 10,
+          "c": 5
+        },
+        {
+          "r": 10,
+          "c": 6
+        },
+        {
+          "r": 10,
+          "c": 7
+        },
+        {
+          "r": 10,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "PLAGUE",
+      "gloss": "A widespread deadly disease.",
+      "path": [
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 6
+        },
+        {
+          "r": 7,
+          "c": 7
+        },
+        {
+          "r": 8,
+          "c": 8
+        },
+        {
+          "r": 9,
+          "c": 9
+        },
+        {
+          "r": 10,
+          "c": 10
+        }
+      ]
+    },
+    {
+      "word": "RENAISSANCE",
+      "gloss": "A revival of art and learning in Europe.",
+      "path": [
+        {
+          "r": 7,
+          "c": 0
+        },
+        {
+          "r": 7,
+          "c": 1
+        },
+        {
+          "r": 7,
+          "c": 2
+        },
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 7,
+          "c": 4
+        },
+        {
+          "r": 7,
+          "c": 5
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 7,
+          "c": 7
+        },
+        {
+          "r": 7,
+          "c": 8
+        },
+        {
+          "r": 7,
+          "c": 9
+        },
+        {
+          "r": 7,
+          "c": 10
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-04T19:31:54.766Z"
+}
