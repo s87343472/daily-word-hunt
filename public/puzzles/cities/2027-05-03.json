@@ -1,0 +1,389 @@
+{
+  "id": "cities-2027-05-03",
+  "playDate": "2027-05-03",
+  "pack": "cities",
+  "series": "cities",
+  "theme": "places",
+  "title": "Cities & Places",
+  "description": "Streets, landmarks, and travel vocabulary for place lovers.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "V",
+      "I",
+      "L",
+      "L",
+      "A",
+      "V",
+      "D",
+      "X",
+      "V",
+      "N"
+    ],
+    [
+      "D",
+      "C",
+      "K",
+      "R",
+      "V",
+      "F",
+      "Q",
+      "Y",
+      "A",
+      "W"
+    ],
+    [
+      "R",
+      "C",
+      "I",
+      "N",
+      "E",
+      "M",
+      "A",
+      "I",
+      "M",
+      "T"
+    ],
+    [
+      "Y",
+      "H",
+      "K",
+      "B",
+      "H",
+      "J",
+      "D",
+      "B",
+      "A",
+      "H"
+    ],
+    [
+      "D",
+      "J",
+      "C",
+      "L",
+      "M",
+      "E",
+      "J",
+      "X",
+      "S",
+      "J"
+    ],
+    [
+      "O",
+      "G",
+      "Q",
+      "W",
+      "M",
+      "A",
+      "I",
+      "A",
+      "C",
+      "Q"
+    ],
+    [
+      "C",
+      "R",
+      "I",
+      "V",
+      "E",
+      "R",
+      "S",
+      "I",
+      "D",
+      "E"
+    ],
+    [
+      "K",
+      "M",
+      "D",
+      "I",
+      "V",
+      "Q",
+      "M",
+      "T",
+      "K",
+      "B"
+    ],
+    [
+      "Y",
+      "P",
+      "A",
+      "R",
+      "K",
+      "A",
+      "Z",
+      "N",
+      "Z",
+      "N"
+    ],
+    [
+      "E",
+      "G",
+      "D",
+      "I",
+      "R",
+      "B",
+      "W",
+      "A",
+      "R",
+      "D"
+    ]
+  ],
+  "words": [
+    {
+      "word": "CINEMA",
+      "gloss": "A place for watching films.",
+      "path": [
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 2,
+          "c": 5
+        },
+        {
+          "r": 2,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "DRAWBRIDGE",
+      "gloss": "A bridge that can be raised.",
+      "path": [
+        {
+          "r": 9,
+          "c": 9
+        },
+        {
+          "r": 9,
+          "c": 8
+        },
+        {
+          "r": 9,
+          "c": 7
+        },
+        {
+          "r": 9,
+          "c": 6
+        },
+        {
+          "r": 9,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 3
+        },
+        {
+          "r": 9,
+          "c": 2
+        },
+        {
+          "r": 9,
+          "c": 1
+        },
+        {
+          "r": 9,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "DRYDOCK",
+      "gloss": "A dock for repairing ships.",
+      "path": [
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 2,
+          "c": 0
+        },
+        {
+          "r": 3,
+          "c": 0
+        },
+        {
+          "r": 4,
+          "c": 0
+        },
+        {
+          "r": 5,
+          "c": 0
+        },
+        {
+          "r": 6,
+          "c": 0
+        },
+        {
+          "r": 7,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "MEDIAN",
+      "gloss": "A strip separating opposing traffic.",
+      "path": [
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 2,
+          "c": 7
+        },
+        {
+          "r": 1,
+          "c": 8
+        },
+        {
+          "r": 0,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "PARK",
+      "gloss": "A public green space for recreation.",
+      "path": [
+        {
+          "r": 8,
+          "c": 1
+        },
+        {
+          "r": 8,
+          "c": 2
+        },
+        {
+          "r": 8,
+          "c": 3
+        },
+        {
+          "r": 8,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "RIVERSIDE",
+      "gloss": "Land along a river.",
+      "path": [
+        {
+          "r": 6,
+          "c": 1
+        },
+        {
+          "r": 6,
+          "c": 2
+        },
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 4
+        },
+        {
+          "r": 6,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 6
+        },
+        {
+          "r": 6,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 8
+        },
+        {
+          "r": 6,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "TAXI",
+      "gloss": "A car for hire with a driver.",
+      "path": [
+        {
+          "r": 2,
+          "c": 9
+        },
+        {
+          "r": 3,
+          "c": 8
+        },
+        {
+          "r": 4,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "VILLA",
+      "gloss": "A large free-standing house.",
+      "path": [
+        {
+          "r": 0,
+          "c": 0
+        },
+        {
+          "r": 0,
+          "c": 1
+        },
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 0,
+          "c": 3
+        },
+        {
+          "r": 0,
+          "c": 4
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-05T19:01:03.253Z"
+}

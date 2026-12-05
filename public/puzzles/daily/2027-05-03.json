@@ -1,0 +1,361 @@
+{
+  "id": "daily-2027-05-03",
+  "playDate": "2027-05-03",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "J",
+      "M",
+      "K",
+      "C",
+      "D",
+      "T",
+      "I",
+      "M",
+      "E",
+      "N"
+    ],
+    [
+      "W",
+      "N",
+      "A",
+      "C",
+      "L",
+      "O",
+      "V",
+      "E",
+      "R",
+      "E"
+    ],
+    [
+      "Y",
+      "W",
+      "Z",
+      "R",
+      "E",
+      "R",
+      "T",
+      "L",
+      "R",
+      "Z"
+    ],
+    [
+      "Y",
+      "I",
+      "U",
+      "O",
+      "S",
+      "C",
+      "P",
+      "O",
+      "L",
+      "Q"
+    ],
+    [
+      "J",
+      "T",
+      "I",
+      "X",
+      "N",
+      "H",
+      "M",
+      "O",
+      "B",
+      "O"
+    ],
+    [
+      "W",
+      "H",
+      "Z",
+      "M",
+      "E",
+      "A",
+      "J",
+      "M",
+      "T",
+      "M"
+    ],
+    [
+      "Z",
+      "Y",
+      "O",
+      "W",
+      "C",
+      "Z",
+      "D",
+      "A",
+      "O",
+      "T"
+    ],
+    [
+      "F",
+      "S",
+      "K",
+      "Y",
+      "Q",
+      "P",
+      "M",
+      "O",
+      "V",
+      "U"
+    ],
+    [
+      "S",
+      "L",
+      "S",
+      "L",
+      "M",
+      "O",
+      "R",
+      "A",
+      "V",
+      "F"
+    ],
+    [
+      "F",
+      "E",
+      "S",
+      "D",
+      "T",
+      "B",
+      "S",
+      "H",
+      "J",
+      "F"
+    ]
+  ],
+  "words": [
+    {
+      "word": "BROOM",
+      "gloss": "A brush on a long handle for sweeping.",
+      "path": [
+        {
+          "r": 9,
+          "c": 5
+        },
+        {
+          "r": 8,
+          "c": 6
+        },
+        {
+          "r": 7,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 8
+        },
+        {
+          "r": 5,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "CLOVER",
+      "gloss": "A plant with three-lobed leaves.",
+      "path": [
+        {
+          "r": 1,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 1,
+          "c": 6
+        },
+        {
+          "r": 1,
+          "c": 7
+        },
+        {
+          "r": 1,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "MARSH",
+      "gloss": "Wet low land.",
+      "path": [
+        {
+          "r": 0,
+          "c": 1
+        },
+        {
+          "r": 1,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 3,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "MOSS",
+      "gloss": "A small green plant growing in clumps.",
+      "path": [
+        {
+          "r": 5,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 2
+        },
+        {
+          "r": 7,
+          "c": 1
+        },
+        {
+          "r": 8,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "SYCAMORE",
+      "gloss": "A large tree with mottled bark.",
+      "path": [
+        {
+          "r": 8,
+          "c": 2
+        },
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 4
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 3,
+          "c": 7
+        },
+        {
+          "r": 2,
+          "c": 8
+        },
+        {
+          "r": 1,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "TOMATO",
+      "gloss": "A red fruit used as a vegetable.",
+      "path": [
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 8,
+          "c": 5
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 6,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 8
+        },
+        {
+          "r": 4,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "TORCH",
+      "gloss": "A portable light flame.",
+      "path": [
+        {
+          "r": 0,
+          "c": 5
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 2,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "WITHY",
+      "gloss": "A tough flexible twig.",
+      "path": [
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 3,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 1
+        },
+        {
+          "r": 5,
+          "c": 1
+        },
+        {
+          "r": 6,
+          "c": 1
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-05T19:01:03.237Z"
+}
