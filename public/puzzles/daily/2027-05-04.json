@@ -1,0 +1,361 @@
+{
+  "id": "daily-2027-05-04",
+  "playDate": "2027-05-04",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "B",
+      "G",
+      "U",
+      "N",
+      "E",
+      "K",
+      "O",
+      "T",
+      "P",
+      "Z"
+    ],
+    [
+      "W",
+      "E",
+      "N",
+      "A",
+      "C",
+      "I",
+      "R",
+      "R",
+      "U",
+      "H"
+    ],
+    [
+      "S",
+      "T",
+      "L",
+      "I",
+      "D",
+      "M",
+      "Q",
+      "M",
+      "E",
+      "N"
+    ],
+    [
+      "P",
+      "H",
+      "I",
+      "K",
+      "L",
+      "E",
+      "Y",
+      "L",
+      "G",
+      "K"
+    ],
+    [
+      "Z",
+      "J",
+      "C",
+      "U",
+      "U",
+      "R",
+      "V",
+      "S",
+      "U",
+      "A"
+    ],
+    [
+      "Y",
+      "C",
+      "L",
+      "P",
+      "G",
+      "C",
+      "A",
+      "A",
+      "A",
+      "V"
+    ],
+    [
+      "P",
+      "K",
+      "O",
+      "V",
+      "G",
+      "Y",
+      "L",
+      "E",
+      "L",
+      "U"
+    ],
+    [
+      "Y",
+      "H",
+      "C",
+      "V",
+      "K",
+      "O",
+      "C",
+      "Y",
+      "Y",
+      "E"
+    ],
+    [
+      "F",
+      "I",
+      "K",
+      "L",
+      "O",
+      "W",
+      "H",
+      "W",
+      "R",
+      "D"
+    ],
+    [
+      "V",
+      "B",
+      "B",
+      "M",
+      "G",
+      "R",
+      "R",
+      "O",
+      "O",
+      "D"
+    ]
+  ],
+  "words": [
+    {
+      "word": "CLOCK",
+      "gloss": "A device that shows the time.",
+      "path": [
+        {
+          "r": 4,
+          "c": 2
+        },
+        {
+          "r": 5,
+          "c": 2
+        },
+        {
+          "r": 6,
+          "c": 2
+        },
+        {
+          "r": 7,
+          "c": 2
+        },
+        {
+          "r": 8,
+          "c": 2
+        }
+      ]
+    },
+    {
+      "word": "DOOR",
+      "gloss": "A movable barrier for an entrance.",
+      "path": [
+        {
+          "r": 9,
+          "c": 9
+        },
+        {
+          "r": 9,
+          "c": 8
+        },
+        {
+          "r": 9,
+          "c": 7
+        },
+        {
+          "r": 9,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "HURRICANE",
+      "gloss": "A violent tropical storm.",
+      "path": [
+        {
+          "r": 1,
+          "c": 9
+        },
+        {
+          "r": 1,
+          "c": 8
+        },
+        {
+          "r": 1,
+          "c": 7
+        },
+        {
+          "r": 1,
+          "c": 6
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 1,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 2
+        },
+        {
+          "r": 1,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "LOOM",
+      "gloss": "A machine for weaving cloth.",
+      "path": [
+        {
+          "r": 6,
+          "c": 6
+        },
+        {
+          "r": 7,
+          "c": 5
+        },
+        {
+          "r": 8,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "MERCY",
+      "gloss": "Compassion shown to someone.",
+      "path": [
+        {
+          "r": 2,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "TOKEN",
+      "gloss": "A symbol or small item representing something.",
+      "path": [
+        {
+          "r": 0,
+          "c": 7
+        },
+        {
+          "r": 0,
+          "c": 6
+        },
+        {
+          "r": 0,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 4
+        },
+        {
+          "r": 0,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "VALE",
+      "gloss": "A valley.",
+      "path": [
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 8
+        },
+        {
+          "r": 7,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "YEARLING",
+      "gloss": "An animal between one and two years old.",
+      "path": [
+        {
+          "r": 7,
+          "c": 8
+        },
+        {
+          "r": 6,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 4
+        },
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 2
+        },
+        {
+          "r": 0,
+          "c": 1
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-06T18:59:27.678Z"
+}
