@@ -1,0 +1,337 @@
+{
+  "id": "nature-2027-05-05",
+  "playDate": "2027-05-05",
+  "pack": "nature",
+  "series": "nature",
+  "theme": "nature",
+  "title": "Nature Series",
+  "description": "Trees, weather, wildlife, and outdoor words — a calm themed daily series.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "C",
+      "M",
+      "N",
+      "H",
+      "I",
+      "L",
+      "L",
+      "X",
+      "Z",
+      "V"
+    ],
+    [
+      "U",
+      "C",
+      "T",
+      "Q",
+      "O",
+      "Q",
+      "I",
+      "G",
+      "U",
+      "P"
+    ],
+    [
+      "L",
+      "T",
+      "K",
+      "T",
+      "I",
+      "R",
+      "I",
+      "K",
+      "S",
+      "A"
+    ],
+    [
+      "Q",
+      "A",
+      "P",
+      "S",
+      "S",
+      "W",
+      "I",
+      "B",
+      "D",
+      "G"
+    ],
+    [
+      "L",
+      "B",
+      "L",
+      "T",
+      "T",
+      "I",
+      "V",
+      "Z",
+      "A",
+      "Y"
+    ],
+    [
+      "X",
+      "E",
+      "U",
+      "U",
+      "A",
+      "D",
+      "M",
+      "M",
+      "O",
+      "S"
+    ],
+    [
+      "E",
+      "U",
+      "N",
+      "L",
+      "E",
+      "N",
+      "H",
+      "Z",
+      "Y",
+      "N"
+    ],
+    [
+      "G",
+      "T",
+      "G",
+      "I",
+      "M",
+      "N",
+      "O",
+      "R",
+      "B",
+      "Y"
+    ],
+    [
+      "S",
+      "R",
+      "H",
+      "P",
+      "Z",
+      "O",
+      "W",
+      "B",
+      "N",
+      "W"
+    ],
+    [
+      "T",
+      "I",
+      "M",
+      "M",
+      "U",
+      "S",
+      "L",
+      "F",
+      "Z",
+      "G"
+    ]
+  ],
+  "words": [
+    {
+      "word": "HILL",
+      "gloss": "A naturally raised area of land.",
+      "path": [
+        {
+          "r": 0,
+          "c": 3
+        },
+        {
+          "r": 0,
+          "c": 4
+        },
+        {
+          "r": 0,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "HORIZON",
+      "gloss": "The line where earth and sky appear to meet.",
+      "path": [
+        {
+          "r": 0,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 2,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 8
+        },
+        {
+          "r": 6,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "HOWL",
+      "gloss": "A long loud cry of a wolf.",
+      "path": [
+        {
+          "r": 6,
+          "c": 6
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 8,
+          "c": 6
+        },
+        {
+          "r": 9,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "ISLE",
+      "gloss": "A small island.",
+      "path": [
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 4,
+          "c": 2
+        },
+        {
+          "r": 5,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "MIST",
+      "gloss": "A thin fog.",
+      "path": [
+        {
+          "r": 5,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 4
+        },
+        {
+          "r": 2,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "SUMMIT",
+      "gloss": "The highest point of a hill or mountain.",
+      "path": [
+        {
+          "r": 9,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 3
+        },
+        {
+          "r": 9,
+          "c": 2
+        },
+        {
+          "r": 9,
+          "c": 1
+        },
+        {
+          "r": 9,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "TULIP",
+      "gloss": "A spring flower from a bulb.",
+      "path": [
+        {
+          "r": 4,
+          "c": 3
+        },
+        {
+          "r": 5,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 8,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "TWIG",
+      "gloss": "A small thin branch.",
+      "path": [
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 2,
+          "c": 6
+        },
+        {
+          "r": 1,
+          "c": 7
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-08T00:14:22.421Z"
+}
