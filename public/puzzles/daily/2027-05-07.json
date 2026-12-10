@@ -1,0 +1,341 @@
+{
+  "id": "daily-2027-05-07",
+  "playDate": "2027-05-07",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "C",
+      "Q",
+      "P",
+      "T",
+      "K",
+      "A",
+      "E",
+      "T",
+      "T",
+      "S"
+    ],
+    [
+      "E",
+      "B",
+      "A",
+      "R",
+      "R",
+      "E",
+      "L",
+      "E",
+      "E",
+      "N"
+    ],
+    [
+      "B",
+      "S",
+      "X",
+      "H",
+      "T",
+      "M",
+      "L",
+      "A",
+      "W",
+      "N"
+    ],
+    [
+      "V",
+      "T",
+      "B",
+      "Q",
+      "O",
+      "D",
+      "G",
+      "X",
+      "B",
+      "U"
+    ],
+    [
+      "L",
+      "A",
+      "A",
+      "L",
+      "W",
+      "U",
+      "T",
+      "Y",
+      "F",
+      "R"
+    ],
+    [
+      "M",
+      "G",
+      "R",
+      "N",
+      "L",
+      "A",
+      "F",
+      "Z",
+      "E",
+      "E"
+    ],
+    [
+      "I",
+      "E",
+      "Q",
+      "L",
+      "O",
+      "H",
+      "F",
+      "Q",
+      "B",
+      "D"
+    ],
+    [
+      "L",
+      "U",
+      "K",
+      "M",
+      "V",
+      "R",
+      "E",
+      "E",
+      "I",
+      "S"
+    ],
+    [
+      "K",
+      "O",
+      "R",
+      "O",
+      "U",
+      "X",
+      "R",
+      "K",
+      "R",
+      "E"
+    ],
+    [
+      "K",
+      "P",
+      "V",
+      "U",
+      "F",
+      "A",
+      "F",
+      "G",
+      "D",
+      "C"
+    ]
+  ],
+  "words": [
+    {
+      "word": "BARREL",
+      "gloss": "A cylindrical container.",
+      "path": [
+        {
+          "r": 1,
+          "c": 1
+        },
+        {
+          "r": 1,
+          "c": 2
+        },
+        {
+          "r": 1,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 1,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "BIRD",
+      "gloss": "A feathered animal that can often fly.",
+      "path": [
+        {
+          "r": 6,
+          "c": 8
+        },
+        {
+          "r": 7,
+          "c": 8
+        },
+        {
+          "r": 8,
+          "c": 8
+        },
+        {
+          "r": 9,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "LAWN",
+      "gloss": "An area of short mown grass.",
+      "path": [
+        {
+          "r": 2,
+          "c": 6
+        },
+        {
+          "r": 2,
+          "c": 7
+        },
+        {
+          "r": 2,
+          "c": 8
+        },
+        {
+          "r": 2,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "MILK",
+      "gloss": "A white liquid from mammals.",
+      "path": [
+        {
+          "r": 5,
+          "c": 0
+        },
+        {
+          "r": 6,
+          "c": 0
+        },
+        {
+          "r": 7,
+          "c": 0
+        },
+        {
+          "r": 8,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "SEAGULL",
+      "gloss": "A common coastal bird.",
+      "path": [
+        {
+          "r": 0,
+          "c": 9
+        },
+        {
+          "r": 1,
+          "c": 8
+        },
+        {
+          "r": 2,
+          "c": 7
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 6,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "STAGE",
+      "gloss": "A raised platform for performances.",
+      "path": [
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 3,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 1
+        },
+        {
+          "r": 5,
+          "c": 1
+        },
+        {
+          "r": 6,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "TEAK",
+      "gloss": "A durable tropical hardwood.",
+      "path": [
+        {
+          "r": 0,
+          "c": 7
+        },
+        {
+          "r": 0,
+          "c": 6
+        },
+        {
+          "r": 0,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "WAFER",
+      "gloss": "A thin crisp biscuit.",
+      "path": [
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 6
+        },
+        {
+          "r": 7,
+          "c": 7
+        },
+        {
+          "r": 8,
+          "c": 8
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-10T01:13:36.238Z"
+}

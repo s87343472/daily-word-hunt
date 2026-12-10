@@ -1,0 +1,349 @@
+{
+  "id": "nature-2027-05-07",
+  "playDate": "2027-05-07",
+  "pack": "nature",
+  "series": "nature",
+  "theme": "nature",
+  "title": "Nature Series",
+  "description": "Trees, weather, wildlife, and outdoor words — a calm themed daily series.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "A",
+      "V",
+      "V",
+      "K",
+      "P",
+      "T",
+      "R",
+      "U",
+      "N",
+      "K"
+    ],
+    [
+      "S",
+      "D",
+      "K",
+      "W",
+      "M",
+      "R",
+      "U",
+      "Z",
+      "Q",
+      "W"
+    ],
+    [
+      "S",
+      "A",
+      "R",
+      "A",
+      "P",
+      "I",
+      "D",
+      "S",
+      "Q",
+      "C"
+    ],
+    [
+      "I",
+      "C",
+      "M",
+      "A",
+      "R",
+      "B",
+      "L",
+      "E",
+      "J",
+      "A"
+    ],
+    [
+      "Y",
+      "R",
+      "A",
+      "M",
+      "S",
+      "F",
+      "U",
+      "H",
+      "B",
+      "G"
+    ],
+    [
+      "U",
+      "Z",
+      "N",
+      "N",
+      "A",
+      "U",
+      "A",
+      "V",
+      "A",
+      "S"
+    ],
+    [
+      "W",
+      "Z",
+      "E",
+      "J",
+      "Y",
+      "O",
+      "M",
+      "X",
+      "D",
+      "C"
+    ],
+    [
+      "J",
+      "L",
+      "E",
+      "F",
+      "E",
+      "O",
+      "L",
+      "M",
+      "A",
+      "Z"
+    ],
+    [
+      "L",
+      "L",
+      "R",
+      "M",
+      "I",
+      "H",
+      "N",
+      "F",
+      "E",
+      "T"
+    ],
+    [
+      "C",
+      "X",
+      "G",
+      "W",
+      "U",
+      "N",
+      "J",
+      "U",
+      "W",
+      "R"
+    ]
+  ],
+  "words": [
+    {
+      "word": "CANYON",
+      "gloss": "A deep gorge with steep sides.",
+      "path": [
+        {
+          "r": 3,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 2
+        },
+        {
+          "r": 5,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 4
+        },
+        {
+          "r": 7,
+          "c": 5
+        },
+        {
+          "r": 8,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "FIN",
+      "gloss": "A thin flat part of a fish used for swimming.",
+      "path": [
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 8,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "GREEN",
+      "gloss": "The color of grass and many leaves.",
+      "path": [
+        {
+          "r": 9,
+          "c": 2
+        },
+        {
+          "r": 8,
+          "c": 2
+        },
+        {
+          "r": 7,
+          "c": 2
+        },
+        {
+          "r": 6,
+          "c": 2
+        },
+        {
+          "r": 5,
+          "c": 2
+        }
+      ]
+    },
+    {
+      "word": "LOAM",
+      "gloss": "Rich fertile soil.",
+      "path": [
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 6,
+          "c": 5
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "MARBLE",
+      "gloss": "A hard crystalline rock.",
+      "path": [
+        {
+          "r": 3,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 3,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 3,
+          "c": 7
+        }
+      ]
+    },
+    {
+      "word": "RAPIDS",
+      "gloss": "A fast-flowing part of a river.",
+      "path": [
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 2,
+          "c": 5
+        },
+        {
+          "r": 2,
+          "c": 6
+        },
+        {
+          "r": 2,
+          "c": 7
+        }
+      ]
+    },
+    {
+      "word": "SUMMER",
+      "gloss": "The warmest season of the year.",
+      "path": [
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 6
+        },
+        {
+          "r": 7,
+          "c": 7
+        },
+        {
+          "r": 8,
+          "c": 8
+        },
+        {
+          "r": 9,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "TRUNK",
+      "gloss": "The main stem of a tree.",
+      "path": [
+        {
+          "r": 0,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 6
+        },
+        {
+          "r": 0,
+          "c": 7
+        },
+        {
+          "r": 0,
+          "c": 8
+        },
+        {
+          "r": 0,
+          "c": 9
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-10T01:13:36.253Z"
+}

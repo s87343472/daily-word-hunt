@@ -1,0 +1,401 @@
+{
+  "id": "cities-2027-05-08",
+  "playDate": "2027-05-08",
+  "pack": "cities",
+  "series": "cities",
+  "theme": "places",
+  "title": "Cities & Places",
+  "description": "Streets, landmarks, and travel vocabulary for place lovers.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "R",
+      "C",
+      "A",
+      "B",
+      "L",
+      "E",
+      "C",
+      "A",
+      "R",
+      "M"
+    ],
+    [
+      "E",
+      "U",
+      "R",
+      "K",
+      "E",
+      "I",
+      "P",
+      "O",
+      "D",
+      "E"
+    ],
+    [
+      "T",
+      "C",
+      "I",
+      "P",
+      "Q",
+      "Y",
+      "T",
+      "Y",
+      "L",
+      "S"
+    ],
+    [
+      "A",
+      "W",
+      "O",
+      "A",
+      "C",
+      "A",
+      "K",
+      "E",
+      "E",
+      "Q"
+    ],
+    [
+      "E",
+      "Y",
+      "N",
+      "R",
+      "L",
+      "E",
+      "Y",
+      "L",
+      "I",
+      "U"
+    ],
+    [
+      "H",
+      "B",
+      "O",
+      "A",
+      "N",
+      "E",
+      "R",
+      "L",
+      "F",
+      "A"
+    ],
+    [
+      "T",
+      "Z",
+      "C",
+      "Q",
+      "E",
+      "I",
+      "B",
+      "A",
+      "R",
+      "R"
+    ],
+    [
+      "E",
+      "S",
+      "X",
+      "B",
+      "U",
+      "B",
+      "C",
+      "U",
+      "I",
+      "E"
+    ],
+    [
+      "E",
+      "S",
+      "H",
+      "Q",
+      "C",
+      "A",
+      "T",
+      "E",
+      "A",
+      "I"
+    ],
+    [
+      "U",
+      "J",
+      "B",
+      "P",
+      "T",
+      "X",
+      "Y",
+      "B",
+      "M",
+      "L"
+    ]
+  ],
+  "words": [
+    {
+      "word": "AIRFIELD",
+      "gloss": "An area for aircraft takeoff and landing.",
+      "path": [
+        {
+          "r": 8,
+          "c": 8
+        },
+        {
+          "r": 7,
+          "c": 8
+        },
+        {
+          "r": 6,
+          "c": 8
+        },
+        {
+          "r": 5,
+          "c": 8
+        },
+        {
+          "r": 4,
+          "c": 8
+        },
+        {
+          "r": 3,
+          "c": 8
+        },
+        {
+          "r": 2,
+          "c": 8
+        },
+        {
+          "r": 1,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "ALLEY",
+      "gloss": "A narrow passage between buildings.",
+      "path": [
+        {
+          "r": 6,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 7
+        },
+        {
+          "r": 4,
+          "c": 7
+        },
+        {
+          "r": 3,
+          "c": 7
+        },
+        {
+          "r": 2,
+          "c": 7
+        }
+      ]
+    },
+    {
+      "word": "CABLECAR",
+      "gloss": "A car pulled by a cable on rails.",
+      "path": [
+        {
+          "r": 0,
+          "c": 1
+        },
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 0,
+          "c": 3
+        },
+        {
+          "r": 0,
+          "c": 4
+        },
+        {
+          "r": 0,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 6
+        },
+        {
+          "r": 0,
+          "c": 7
+        },
+        {
+          "r": 0,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "CORNICE",
+      "gloss": "A decorative molding at the top of a wall.",
+      "path": [
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 3,
+          "c": 2
+        },
+        {
+          "r": 4,
+          "c": 3
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 6,
+          "c": 5
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 8,
+          "c": 7
+        }
+      ]
+    },
+    {
+      "word": "ESCALATOR",
+      "gloss": "A moving staircase.",
+      "path": [
+        {
+          "r": 8,
+          "c": 0
+        },
+        {
+          "r": 7,
+          "c": 1
+        },
+        {
+          "r": 6,
+          "c": 2
+        },
+        {
+          "r": 5,
+          "c": 3
+        },
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 2,
+          "c": 6
+        },
+        {
+          "r": 1,
+          "c": 7
+        },
+        {
+          "r": 0,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "QUAY",
+      "gloss": "A stone or metal platform beside water for ships.",
+      "path": [
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 7,
+          "c": 4
+        },
+        {
+          "r": 8,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "SQUARE",
+      "gloss": "An open area in a town.",
+      "path": [
+        {
+          "r": 2,
+          "c": 9
+        },
+        {
+          "r": 3,
+          "c": 9
+        },
+        {
+          "r": 4,
+          "c": 9
+        },
+        {
+          "r": 5,
+          "c": 9
+        },
+        {
+          "r": 6,
+          "c": 9
+        },
+        {
+          "r": 7,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "THEATER",
+      "gloss": "A building for plays and performances.",
+      "path": [
+        {
+          "r": 6,
+          "c": 0
+        },
+        {
+          "r": 5,
+          "c": 0
+        },
+        {
+          "r": 4,
+          "c": 0
+        },
+        {
+          "r": 3,
+          "c": 0
+        },
+        {
+          "r": 2,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 0,
+          "c": 0
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-10T01:13:36.269Z"
+}

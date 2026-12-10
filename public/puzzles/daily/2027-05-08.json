@@ -1,0 +1,365 @@
+{
+  "id": "daily-2027-05-08",
+  "playDate": "2027-05-08",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "Z",
+      "O",
+      "I",
+      "Y",
+      "N",
+      "U",
+      "Y",
+      "A",
+      "A",
+      "D"
+    ],
+    [
+      "A",
+      "L",
+      "N",
+      "V",
+      "A",
+      "A",
+      "M",
+      "L",
+      "I",
+      "A"
+    ],
+    [
+      "E",
+      "I",
+      "H",
+      "K",
+      "R",
+      "F",
+      "S",
+      "T",
+      "R",
+      "Z"
+    ],
+    [
+      "W",
+      "C",
+      "L",
+      "R",
+      "U",
+      "M",
+      "P",
+      "W",
+      "E",
+      "K"
+    ],
+    [
+      "I",
+      "X",
+      "O",
+      "O",
+      "K",
+      "T",
+      "O",
+      "O",
+      "T",
+      "B"
+    ],
+    [
+      "S",
+      "W",
+      "C",
+      "O",
+      "N",
+      "A",
+      "U",
+      "R",
+      "W",
+      "R"
+    ],
+    [
+      "H",
+      "Y",
+      "X",
+      "W",
+      "P",
+      "G",
+      "T",
+      "T",
+      "E",
+      "A"
+    ],
+    [
+      "V",
+      "R",
+      "S",
+      "W",
+      "O",
+      "Z",
+      "A",
+      "H",
+      "P",
+      "I"
+    ],
+    [
+      "N",
+      "E",
+      "D",
+      "R",
+      "A",
+      "W",
+      "W",
+      "M",
+      "D",
+      "D"
+    ],
+    [
+      "K",
+      "H",
+      "U",
+      "R",
+      "M",
+      "K",
+      "O",
+      "E",
+      "G",
+      "S"
+    ]
+  ],
+  "words": [
+    {
+      "word": "BRAID",
+      "gloss": "Interwoven strands of hair or cord.",
+      "path": [
+        {
+          "r": 4,
+          "c": 9
+        },
+        {
+          "r": 5,
+          "c": 9
+        },
+        {
+          "r": 6,
+          "c": 9
+        },
+        {
+          "r": 7,
+          "c": 9
+        },
+        {
+          "r": 8,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "MAGNOLIA",
+      "gloss": "A tree with large fragrant flowers.",
+      "path": [
+        {
+          "r": 8,
+          "c": 7
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 6,
+          "c": 5
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 3
+        },
+        {
+          "r": 3,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 1,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "PEWTER",
+      "gloss": "A gray alloy of tin.",
+      "path": [
+        {
+          "r": 7,
+          "c": 8
+        },
+        {
+          "r": 6,
+          "c": 8
+        },
+        {
+          "r": 5,
+          "c": 8
+        },
+        {
+          "r": 4,
+          "c": 8
+        },
+        {
+          "r": 3,
+          "c": 8
+        },
+        {
+          "r": 2,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "SPOUT",
+      "gloss": "A tube for pouring liquid.",
+      "path": [
+        {
+          "r": 2,
+          "c": 6
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 6
+        },
+        {
+          "r": 6,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "WARDEN",
+      "gloss": "A person in charge of a place.",
+      "path": [
+        {
+          "r": 8,
+          "c": 5
+        },
+        {
+          "r": 8,
+          "c": 4
+        },
+        {
+          "r": 8,
+          "c": 3
+        },
+        {
+          "r": 8,
+          "c": 2
+        },
+        {
+          "r": 8,
+          "c": 1
+        },
+        {
+          "r": 8,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "WISH",
+      "gloss": "A desire for something.",
+      "path": [
+        {
+          "r": 3,
+          "c": 0
+        },
+        {
+          "r": 4,
+          "c": 0
+        },
+        {
+          "r": 5,
+          "c": 0
+        },
+        {
+          "r": 6,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "WORTH",
+      "gloss": "Value or merit.",
+      "path": [
+        {
+          "r": 3,
+          "c": 7
+        },
+        {
+          "r": 4,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 7
+        },
+        {
+          "r": 7,
+          "c": 7
+        }
+      ]
+    },
+    {
+      "word": "YARROW",
+      "gloss": "A flowering plant with flat clusters.",
+      "path": [
+        {
+          "r": 0,
+          "c": 6
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 4,
+          "c": 2
+        },
+        {
+          "r": 5,
+          "c": 1
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-10T01:13:36.243Z"
+}
