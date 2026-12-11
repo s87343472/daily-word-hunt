@@ -1,0 +1,357 @@
+{
+  "id": "nature-2027-05-09",
+  "playDate": "2027-05-09",
+  "pack": "nature",
+  "series": "nature",
+  "theme": "nature",
+  "title": "Nature Series",
+  "description": "Trees, weather, wildlife, and outdoor words — a calm themed daily series.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "K",
+      "K",
+      "C",
+      "U",
+      "Y",
+      "J",
+      "T",
+      "E",
+      "L",
+      "W"
+    ],
+    [
+      "K",
+      "B",
+      "Q",
+      "A",
+      "Q",
+      "A",
+      "S",
+      "Y",
+      "C",
+      "Z"
+    ],
+    [
+      "P",
+      "L",
+      "A",
+      "I",
+      "N",
+      "S",
+      "O",
+      "C",
+      "Q",
+      "A"
+    ],
+    [
+      "H",
+      "F",
+      "N",
+      "Y",
+      "R",
+      "U",
+      "R",
+      "C",
+      "K",
+      "M"
+    ],
+    [
+      "J",
+      "Q",
+      "A",
+      "P",
+      "K",
+      "E",
+      "F",
+      "O",
+      "I",
+      "B"
+    ],
+    [
+      "F",
+      "I",
+      "T",
+      "N",
+      "Y",
+      "B",
+      "V",
+      "R",
+      "Y",
+      "E"
+    ],
+    [
+      "D",
+      "P",
+      "V",
+      "O",
+      "A",
+      "V",
+      "P",
+      "A",
+      "V",
+      "R"
+    ],
+    [
+      "V",
+      "A",
+      "L",
+      "L",
+      "E",
+      "Y",
+      "F",
+      "L",
+      "E",
+      "R"
+    ],
+    [
+      "W",
+      "D",
+      "F",
+      "E",
+      "A",
+      "T",
+      "H",
+      "E",
+      "R",
+      "B"
+    ],
+    [
+      "M",
+      "R",
+      "B",
+      "X",
+      "F",
+      "A",
+      "S",
+      "W",
+      "Y",
+      "F"
+    ]
+  ],
+  "words": [
+    {
+      "word": "AMBER",
+      "gloss": "Fossilized tree resin.",
+      "path": [
+        {
+          "r": 2,
+          "c": 9
+        },
+        {
+          "r": 3,
+          "c": 9
+        },
+        {
+          "r": 4,
+          "c": 9
+        },
+        {
+          "r": 5,
+          "c": 9
+        },
+        {
+          "r": 6,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "BAY",
+      "gloss": "A broad inlet of the sea.",
+      "path": [
+        {
+          "r": 1,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "BEAVER",
+      "gloss": "A rodent that builds dams.",
+      "path": [
+        {
+          "r": 8,
+          "c": 9
+        },
+        {
+          "r": 7,
+          "c": 8
+        },
+        {
+          "r": 6,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "CORAL",
+      "gloss": "Hard marine growth forming reefs.",
+      "path": [
+        {
+          "r": 3,
+          "c": 7
+        },
+        {
+          "r": 4,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 7
+        },
+        {
+          "r": 7,
+          "c": 7
+        }
+      ]
+    },
+    {
+      "word": "FEATHER",
+      "gloss": "One of the light growths covering a bird.",
+      "path": [
+        {
+          "r": 8,
+          "c": 2
+        },
+        {
+          "r": 8,
+          "c": 3
+        },
+        {
+          "r": 8,
+          "c": 4
+        },
+        {
+          "r": 8,
+          "c": 5
+        },
+        {
+          "r": 8,
+          "c": 6
+        },
+        {
+          "r": 8,
+          "c": 7
+        },
+        {
+          "r": 8,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "FROST",
+      "gloss": "Ice crystals on a cold surface.",
+      "path": [
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 2,
+          "c": 6
+        },
+        {
+          "r": 1,
+          "c": 6
+        },
+        {
+          "r": 0,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "PLAINS",
+      "gloss": "Large flat areas of land.",
+      "path": [
+        {
+          "r": 2,
+          "c": 0
+        },
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 2,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "VALLEY",
+      "gloss": "Low land between hills or mountains.",
+      "path": [
+        {
+          "r": 7,
+          "c": 0
+        },
+        {
+          "r": 7,
+          "c": 1
+        },
+        {
+          "r": 7,
+          "c": 2
+        },
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 7,
+          "c": 4
+        },
+        {
+          "r": 7,
+          "c": 5
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-11T04:01:42.566Z"
+}
