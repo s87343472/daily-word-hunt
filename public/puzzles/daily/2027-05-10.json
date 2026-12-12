@@ -1,0 +1,349 @@
+{
+  "id": "daily-2027-05-10",
+  "playDate": "2027-05-10",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "A",
+      "Z",
+      "U",
+      "V",
+      "N",
+      "W",
+      "A",
+      "W",
+      "J",
+      "N"
+    ],
+    [
+      "X",
+      "N",
+      "F",
+      "S",
+      "I",
+      "H",
+      "U",
+      "Z",
+      "D",
+      "Q"
+    ],
+    [
+      "J",
+      "H",
+      "G",
+      "Y",
+      "G",
+      "O",
+      "Y",
+      "B",
+      "L",
+      "S"
+    ],
+    [
+      "C",
+      "A",
+      "I",
+      "L",
+      "I",
+      "L",
+      "U",
+      "T",
+      "V",
+      "E"
+    ],
+    [
+      "F",
+      "N",
+      "D",
+      "Z",
+      "E",
+      "I",
+      "S",
+      "Z",
+      "N",
+      "V"
+    ],
+    [
+      "K",
+      "D",
+      "O",
+      "E",
+      "P",
+      "H",
+      "L",
+      "I",
+      "A",
+      "E"
+    ],
+    [
+      "I",
+      "N",
+      "P",
+      "G",
+      "A",
+      "U",
+      "M",
+      "T",
+      "R",
+      "N"
+    ],
+    [
+      "E",
+      "Y",
+      "X",
+      "R",
+      "B",
+      "S",
+      "L",
+      "F",
+      "G",
+      "I"
+    ],
+    [
+      "J",
+      "N",
+      "E",
+      "N",
+      "A",
+      "A",
+      "Z",
+      "X",
+      "M",
+      "N"
+    ],
+    [
+      "Z",
+      "J",
+      "I",
+      "J",
+      "S",
+      "D",
+      "K",
+      "M",
+      "D",
+      "G"
+    ]
+  ],
+  "words": [
+    {
+      "word": "ANGLE",
+      "gloss": "The space between two meeting lines.",
+      "path": [
+        {
+          "r": 0,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 4,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "ATLAS",
+      "gloss": "A book of maps.",
+      "path": [
+        {
+          "r": 5,
+          "c": 8
+        },
+        {
+          "r": 6,
+          "c": 7
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 8,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "EVENING",
+      "gloss": "The later part of the day.",
+      "path": [
+        {
+          "r": 3,
+          "c": 9
+        },
+        {
+          "r": 4,
+          "c": 9
+        },
+        {
+          "r": 5,
+          "c": 9
+        },
+        {
+          "r": 6,
+          "c": 9
+        },
+        {
+          "r": 7,
+          "c": 9
+        },
+        {
+          "r": 8,
+          "c": 9
+        },
+        {
+          "r": 9,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "HAND",
+      "gloss": "The end of the arm with fingers.",
+      "path": [
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 3,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 1
+        },
+        {
+          "r": 5,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "JADE",
+      "gloss": "A hard green gemstone.",
+      "path": [
+        {
+          "r": 2,
+          "c": 0
+        },
+        {
+          "r": 3,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 2
+        },
+        {
+          "r": 5,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "JASMINE",
+      "gloss": "A fragrant flowering plant.",
+      "path": [
+        {
+          "r": 9,
+          "c": 3
+        },
+        {
+          "r": 8,
+          "c": 4
+        },
+        {
+          "r": 7,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 7
+        },
+        {
+          "r": 4,
+          "c": 8
+        },
+        {
+          "r": 3,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "SHARE",
+      "gloss": "To give a portion to others.",
+      "path": [
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 4
+        },
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 8,
+          "c": 2
+        }
+      ]
+    },
+    {
+      "word": "ZONE",
+      "gloss": "An area with a particular character.",
+      "path": [
+        {
+          "r": 4,
+          "c": 3
+        },
+        {
+          "r": 5,
+          "c": 2
+        },
+        {
+          "r": 6,
+          "c": 1
+        },
+        {
+          "r": 7,
+          "c": 0
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-12T03:54:08.934Z"
+}
