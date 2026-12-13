@@ -1,0 +1,329 @@
+{
+  "id": "daily-2027-05-11",
+  "playDate": "2027-05-11",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "N",
+      "G",
+      "Q",
+      "M",
+      "G",
+      "Z",
+      "V",
+      "Q",
+      "N",
+      "K"
+    ],
+    [
+      "O",
+      "C",
+      "T",
+      "W",
+      "I",
+      "R",
+      "L",
+      "R",
+      "N",
+      "E"
+    ],
+    [
+      "L",
+      "D",
+      "E",
+      "X",
+      "J",
+      "B",
+      "H",
+      "U",
+      "G",
+      "P"
+    ],
+    [
+      "Y",
+      "Q",
+      "Q",
+      "R",
+      "R",
+      "S",
+      "R",
+      "X",
+      "Q",
+      "T"
+    ],
+    [
+      "P",
+      "E",
+      "S",
+      "I",
+      "E",
+      "H",
+      "F",
+      "R",
+      "Y",
+      "E"
+    ],
+    [
+      "C",
+      "R",
+      "W",
+      "E",
+      "Q",
+      "A",
+      "Q",
+      "A",
+      "T",
+      "R"
+    ],
+    [
+      "G",
+      "Z",
+      "I",
+      "B",
+      "E",
+      "P",
+      "L",
+      "U",
+      "W",
+      "M"
+    ],
+    [
+      "T",
+      "V",
+      "T",
+      "S",
+      "B",
+      "E",
+      "L",
+      "V",
+      "N",
+      "Q"
+    ],
+    [
+      "A",
+      "A",
+      "P",
+      "Y",
+      "M",
+      "F",
+      "H",
+      "A",
+      "W",
+      "K"
+    ],
+    [
+      "Q",
+      "F",
+      "U",
+      "A",
+      "D",
+      "F",
+      "Q",
+      "J",
+      "A",
+      "W"
+    ]
+  ],
+  "words": [
+    {
+      "word": "CEREAL",
+      "gloss": "A grain used as food.",
+      "path": [
+        {
+          "r": 1,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "FLUTE",
+      "gloss": "A woodwind musical instrument.",
+      "path": [
+        {
+          "r": 8,
+          "c": 5
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 6,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 8
+        },
+        {
+          "r": 4,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "HAWK",
+      "gloss": "A bird of prey.",
+      "path": [
+        {
+          "r": 8,
+          "c": 6
+        },
+        {
+          "r": 8,
+          "c": 7
+        },
+        {
+          "r": 8,
+          "c": 8
+        },
+        {
+          "r": 8,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "PRISM",
+      "gloss": "A transparent object that splits light.",
+      "path": [
+        {
+          "r": 4,
+          "c": 0
+        },
+        {
+          "r": 5,
+          "c": 1
+        },
+        {
+          "r": 6,
+          "c": 2
+        },
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 8,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "RUN",
+      "gloss": "To move quickly on foot.",
+      "path": [
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 2,
+          "c": 7
+        },
+        {
+          "r": 1,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "SHAPE",
+      "gloss": "The form of an object.",
+      "path": [
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 5
+        },
+        {
+          "r": 7,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "TWIRL",
+      "gloss": "To spin quickly.",
+      "path": [
+        {
+          "r": 1,
+          "c": 2
+        },
+        {
+          "r": 1,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 1,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "YEW",
+      "gloss": "An evergreen tree with red berries.",
+      "path": [
+        {
+          "r": 3,
+          "c": 0
+        },
+        {
+          "r": 4,
+          "c": 1
+        },
+        {
+          "r": 5,
+          "c": 2
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-13T02:30:37.022Z"
+}

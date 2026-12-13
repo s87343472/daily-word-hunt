@@ -1,0 +1,349 @@
+{
+  "id": "nature-2027-05-11",
+  "playDate": "2027-05-11",
+  "pack": "nature",
+  "series": "nature",
+  "theme": "nature",
+  "title": "Nature Series",
+  "description": "Trees, weather, wildlife, and outdoor words — a calm themed daily series.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "W",
+      "Y",
+      "F",
+      "E",
+      "E",
+      "R",
+      "E",
+      "E",
+      "E",
+      "C"
+    ],
+    [
+      "D",
+      "B",
+      "V",
+      "A",
+      "Q",
+      "R",
+      "O",
+      "E",
+      "Q",
+      "K"
+    ],
+    [
+      "O",
+      "X",
+      "S",
+      "R",
+      "U",
+      "N",
+      "K",
+      "G",
+      "W",
+      "L"
+    ],
+    [
+      "X",
+      "B",
+      "R",
+      "T",
+      "F",
+      "O",
+      "S",
+      "S",
+      "I",
+      "L"
+    ],
+    [
+      "L",
+      "D",
+      "A",
+      "E",
+      "E",
+      "B",
+      "O",
+      "D",
+      "T",
+      "I"
+    ],
+    [
+      "E",
+      "N",
+      "X",
+      "L",
+      "T",
+      "L",
+      "V",
+      "W",
+      "E",
+      "M"
+    ],
+    [
+      "N",
+      "P",
+      "B",
+      "P",
+      "G",
+      "N",
+      "G",
+      "W",
+      "D",
+      "N"
+    ],
+    [
+      "D",
+      "E",
+      "F",
+      "E",
+      "E",
+      "H",
+      "I",
+      "N",
+      "W",
+      "A"
+    ],
+    [
+      "Z",
+      "C",
+      "D",
+      "A",
+      "N",
+      "V",
+      "L",
+      "W",
+      "U",
+      "I"
+    ],
+    [
+      "O",
+      "O",
+      "U",
+      "K",
+      "L",
+      "O",
+      "T",
+      "U",
+      "S",
+      "J"
+    ]
+  ],
+  "words": [
+    {
+      "word": "DEN",
+      "gloss": "A wild animal’s hidden home.",
+      "path": [
+        {
+          "r": 4,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 8
+        },
+        {
+          "r": 6,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "FOSSIL",
+      "gloss": "Preserved remains of ancient life.",
+      "path": [
+        {
+          "r": 3,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 3,
+          "c": 7
+        },
+        {
+          "r": 3,
+          "c": 8
+        },
+        {
+          "r": 3,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "JUNGLE",
+      "gloss": "Dense tropical forest.",
+      "path": [
+        {
+          "r": 9,
+          "c": 9
+        },
+        {
+          "r": 8,
+          "c": 8
+        },
+        {
+          "r": 7,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "LOTUS",
+      "gloss": "A water plant with large flowers.",
+      "path": [
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 6
+        },
+        {
+          "r": 9,
+          "c": 7
+        },
+        {
+          "r": 9,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "NATURE",
+      "gloss": "The physical world not made by humans.",
+      "path": [
+        {
+          "r": 5,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "PEAK",
+      "gloss": "The pointed top of a mountain.",
+      "path": [
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 8,
+          "c": 3
+        },
+        {
+          "r": 9,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "REEFY",
+      "gloss": "Relating to a reef.",
+      "path": [
+        {
+          "r": 0,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 4
+        },
+        {
+          "r": 0,
+          "c": 3
+        },
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 0,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "WINTER",
+      "gloss": "The coldest season of the year.",
+      "path": [
+        {
+          "r": 8,
+          "c": 7
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 6,
+          "c": 5
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 3
+        },
+        {
+          "r": 3,
+          "c": 2
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-13T02:30:37.028Z"
+}
