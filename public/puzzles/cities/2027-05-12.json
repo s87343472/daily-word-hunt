@@ -1,0 +1,381 @@
+{
+  "id": "cities-2027-05-12",
+  "playDate": "2027-05-12",
+  "pack": "cities",
+  "series": "cities",
+  "theme": "places",
+  "title": "Cities & Places",
+  "description": "Streets, landmarks, and travel vocabulary for place lovers.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "S",
+      "A",
+      "A",
+      "Y",
+      "T",
+      "F",
+      "O",
+      "L",
+      "Q",
+      "Y"
+    ],
+    [
+      "E",
+      "D",
+      "W",
+      "T",
+      "E",
+      "C",
+      "C",
+      "P",
+      "G",
+      "Y"
+    ],
+    [
+      "Q",
+      "V",
+      "N",
+      "F",
+      "T",
+      "O",
+      "A",
+      "K",
+      "N",
+      "J"
+    ],
+    [
+      "A",
+      "A",
+      "N",
+      "A",
+      "N",
+      "I",
+      "A",
+      "G",
+      "I",
+      "M"
+    ],
+    [
+      "T",
+      "S",
+      "X",
+      "D",
+      "T",
+      "T",
+      "C",
+      "P",
+      "K",
+      "L"
+    ],
+    [
+      "R",
+      "A",
+      "O",
+      "J",
+      "Z",
+      "S",
+      "U",
+      "M",
+      "R",
+      "C"
+    ],
+    [
+      "I",
+      "R",
+      "D",
+      "Y",
+      "C",
+      "Y",
+      "D",
+      "T",
+      "A",
+      "U"
+    ],
+    [
+      "U",
+      "W",
+      "O",
+      "N",
+      "R",
+      "G",
+      "N",
+      "N",
+      "P",
+      "R"
+    ],
+    [
+      "M",
+      "S",
+      "X",
+      "Q",
+      "P",
+      "J",
+      "Q",
+      "Q",
+      "A",
+      "B"
+    ],
+    [
+      "W",
+      "K",
+      "L",
+      "A",
+      "W",
+      "D",
+      "R",
+      "A",
+      "O",
+      "B"
+    ]
+  ],
+  "words": [
+    {
+      "word": "ATRIUM",
+      "gloss": "A large open central space in a building.",
+      "path": [
+        {
+          "r": 3,
+          "c": 0
+        },
+        {
+          "r": 4,
+          "c": 0
+        },
+        {
+          "r": 5,
+          "c": 0
+        },
+        {
+          "r": 6,
+          "c": 0
+        },
+        {
+          "r": 7,
+          "c": 0
+        },
+        {
+          "r": 8,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "ATTIC",
+      "gloss": "A room just under the roof.",
+      "path": [
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 1,
+          "c": 3
+        },
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "BANDSTAND",
+      "gloss": "A platform for outdoor music.",
+      "path": [
+        {
+          "r": 9,
+          "c": 9
+        },
+        {
+          "r": 8,
+          "c": 8
+        },
+        {
+          "r": 7,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 1,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "BOARDWALK",
+      "gloss": "A wooden walkway along a beach.",
+      "path": [
+        {
+          "r": 9,
+          "c": 9
+        },
+        {
+          "r": 9,
+          "c": 8
+        },
+        {
+          "r": 9,
+          "c": 7
+        },
+        {
+          "r": 9,
+          "c": 6
+        },
+        {
+          "r": 9,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 3
+        },
+        {
+          "r": 9,
+          "c": 2
+        },
+        {
+          "r": 9,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "CONDO",
+      "gloss": "A privately owned apartment unit.",
+      "path": [
+        {
+          "r": 1,
+          "c": 6
+        },
+        {
+          "r": 2,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 3
+        },
+        {
+          "r": 5,
+          "c": 2
+        }
+      ]
+    },
+    {
+      "word": "CURB",
+      "gloss": "The edge of a sidewalk.",
+      "path": [
+        {
+          "r": 5,
+          "c": 9
+        },
+        {
+          "r": 6,
+          "c": 9
+        },
+        {
+          "r": 7,
+          "c": 9
+        },
+        {
+          "r": 8,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "LOFT",
+      "gloss": "An open upper-level living space.",
+      "path": [
+        {
+          "r": 0,
+          "c": 7
+        },
+        {
+          "r": 0,
+          "c": 6
+        },
+        {
+          "r": 0,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "PARKING",
+      "gloss": "A place to leave vehicles.",
+      "path": [
+        {
+          "r": 7,
+          "c": 8
+        },
+        {
+          "r": 6,
+          "c": 8
+        },
+        {
+          "r": 5,
+          "c": 8
+        },
+        {
+          "r": 4,
+          "c": 8
+        },
+        {
+          "r": 3,
+          "c": 8
+        },
+        {
+          "r": 2,
+          "c": 8
+        },
+        {
+          "r": 1,
+          "c": 8
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-14T02:17:02.578Z"
+}

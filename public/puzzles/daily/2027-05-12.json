@@ -1,0 +1,353 @@
+{
+  "id": "daily-2027-05-12",
+  "playDate": "2027-05-12",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "D",
+      "T",
+      "L",
+      "D",
+      "I",
+      "S",
+      "X",
+      "K",
+      "D",
+      "C"
+    ],
+    [
+      "Y",
+      "L",
+      "C",
+      "Q",
+      "U",
+      "Y",
+      "E",
+      "C",
+      "G",
+      "R"
+    ],
+    [
+      "W",
+      "N",
+      "I",
+      "L",
+      "S",
+      "U",
+      "R",
+      "A",
+      "P",
+      "I"
+    ],
+    [
+      "M",
+      "A",
+      "T",
+      "U",
+      "T",
+      "K",
+      "R",
+      "L",
+      "A",
+      "C"
+    ],
+    [
+      "T",
+      "R",
+      "S",
+      "B",
+      "B",
+      "L",
+      "A",
+      "Z",
+      "P",
+      "E"
+    ],
+    [
+      "Y",
+      "O",
+      "O",
+      "P",
+      "I",
+      "C",
+      "Y",
+      "T",
+      "M",
+      "L"
+    ],
+    [
+      "M",
+      "Q",
+      "L",
+      "C",
+      "E",
+      "O",
+      "B",
+      "O",
+      "U",
+      "K"
+    ],
+    [
+      "R",
+      "J",
+      "O",
+      "I",
+      "V",
+      "N",
+      "O",
+      "F",
+      "S",
+      "P"
+    ],
+    [
+      "Z",
+      "T",
+      "D",
+      "O",
+      "P",
+      "Z",
+      "T",
+      "G",
+      "S",
+      "S"
+    ],
+    [
+      "T",
+      "Z",
+      "W",
+      "O",
+      "N",
+      "D",
+      "E",
+      "R",
+      "I",
+      "E"
+    ]
+  ],
+  "words": [
+    {
+      "word": "ASPEN",
+      "gloss": "A tree with trembling leaves.",
+      "path": [
+        {
+          "r": 3,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 2
+        },
+        {
+          "r": 5,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 4
+        },
+        {
+          "r": 7,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "BUILD",
+      "gloss": "To construct.",
+      "path": [
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 1,
+          "c": 1
+        },
+        {
+          "r": 0,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "GARLIC",
+      "gloss": "A pungent bulb used in cooking.",
+      "path": [
+        {
+          "r": 1,
+          "c": 8
+        },
+        {
+          "r": 2,
+          "c": 7
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 6,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "PILOT",
+      "gloss": "A person who flies an aircraft.",
+      "path": [
+        {
+          "r": 8,
+          "c": 4
+        },
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 2
+        },
+        {
+          "r": 5,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "PLACE",
+      "gloss": "A particular position or area.",
+      "path": [
+        {
+          "r": 2,
+          "c": 8
+        },
+        {
+          "r": 3,
+          "c": 7
+        },
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "RICE",
+      "gloss": "A grain staple in many cuisines.",
+      "path": [
+        {
+          "r": 1,
+          "c": 9
+        },
+        {
+          "r": 2,
+          "c": 9
+        },
+        {
+          "r": 3,
+          "c": 9
+        },
+        {
+          "r": 4,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "SULTRY",
+      "gloss": "Hot and humid.",
+      "path": [
+        {
+          "r": 0,
+          "c": 5
+        },
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 3,
+          "c": 2
+        },
+        {
+          "r": 4,
+          "c": 1
+        },
+        {
+          "r": 5,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "WONDER",
+      "gloss": "A feeling of amazement.",
+      "path": [
+        {
+          "r": 9,
+          "c": 2
+        },
+        {
+          "r": 9,
+          "c": 3
+        },
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 6
+        },
+        {
+          "r": 9,
+          "c": 7
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-14T02:17:02.565Z"
+}
