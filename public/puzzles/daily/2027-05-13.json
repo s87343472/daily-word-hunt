@@ -1,0 +1,337 @@
+{
+  "id": "daily-2027-05-13",
+  "playDate": "2027-05-13",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "G",
+      "S",
+      "N",
+      "D",
+      "C",
+      "E",
+      "N",
+      "V",
+      "U",
+      "T"
+    ],
+    [
+      "Y",
+      "A",
+      "B",
+      "J",
+      "P",
+      "S",
+      "E",
+      "Y",
+      "I",
+      "D"
+    ],
+    [
+      "Z",
+      "L",
+      "J",
+      "O",
+      "T",
+      "M",
+      "X",
+      "D",
+      "R",
+      "D"
+    ],
+    [
+      "M",
+      "M",
+      "H",
+      "N",
+      "U",
+      "R",
+      "E",
+      "K",
+      "D",
+      "V"
+    ],
+    [
+      "G",
+      "O",
+      "C",
+      "A",
+      "W",
+      "E",
+      "E",
+      "K",
+      "A",
+      "R"
+    ],
+    [
+      "C",
+      "N",
+      "C",
+      "O",
+      "T",
+      "T",
+      "O",
+      "N",
+      "Y",
+      "K"
+    ],
+    [
+      "E",
+      "L",
+      "R",
+      "M",
+      "F",
+      "H",
+      "K",
+      "X",
+      "C",
+      "B"
+    ],
+    [
+      "R",
+      "O",
+      "O",
+      "Z",
+      "L",
+      "S",
+      "G",
+      "F",
+      "D",
+      "H"
+    ],
+    [
+      "I",
+      "X",
+      "K",
+      "T",
+      "U",
+      "O",
+      "O",
+      "I",
+      "U",
+      "U"
+    ],
+    [
+      "X",
+      "M",
+      "Q",
+      "D",
+      "H",
+      "H",
+      "F",
+      "H",
+      "L",
+      "P"
+    ]
+  ],
+  "words": [
+    {
+      "word": "CLOTH",
+      "gloss": "Fabric made by weaving fibers.",
+      "path": [
+        {
+          "r": 5,
+          "c": 0
+        },
+        {
+          "r": 6,
+          "c": 1
+        },
+        {
+          "r": 7,
+          "c": 2
+        },
+        {
+          "r": 8,
+          "c": 3
+        },
+        {
+          "r": 9,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "DUSK",
+      "gloss": "The dim light after sunset.",
+      "path": [
+        {
+          "r": 9,
+          "c": 3
+        },
+        {
+          "r": 8,
+          "c": 4
+        },
+        {
+          "r": 7,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "HOPE",
+      "gloss": "A feeling of expectation and desire.",
+      "path": [
+        {
+          "r": 3,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 0,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "LIGHT",
+      "gloss": "Brightness that lets us see.",
+      "path": [
+        {
+          "r": 9,
+          "c": 8
+        },
+        {
+          "r": 8,
+          "c": 7
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 6,
+          "c": 5
+        },
+        {
+          "r": 5,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "SALMON",
+      "gloss": "A fish that migrates from sea to river.",
+      "path": [
+        {
+          "r": 0,
+          "c": 1
+        },
+        {
+          "r": 1,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 3,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 1
+        },
+        {
+          "r": 5,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "TIDE",
+      "gloss": "The rise and fall of the sea.",
+      "path": [
+        {
+          "r": 0,
+          "c": 9
+        },
+        {
+          "r": 1,
+          "c": 8
+        },
+        {
+          "r": 2,
+          "c": 7
+        },
+        {
+          "r": 3,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "TRENCH",
+      "gloss": "A long narrow ditch.",
+      "path": [
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 8
+        },
+        {
+          "r": 7,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "WEEK",
+      "gloss": "A period of seven days.",
+      "path": [
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 7
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-15T08:10:00.029Z"
+}
