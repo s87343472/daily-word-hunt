@@ -1,0 +1,349 @@
+{
+  "id": "daily-2027-05-14",
+  "playDate": "2027-05-14",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "K",
+      "E",
+      "H",
+      "X",
+      "G",
+      "G",
+      "Q",
+      "V",
+      "P",
+      "R"
+    ],
+    [
+      "G",
+      "B",
+      "P",
+      "S",
+      "T",
+      "U",
+      "N",
+      "B",
+      "T",
+      "P"
+    ],
+    [
+      "D",
+      "L",
+      "B",
+      "I",
+      "B",
+      "A",
+      "P",
+      "O",
+      "D",
+      "H"
+    ],
+    [
+      "M",
+      "O",
+      "M",
+      "P",
+      "W",
+      "U",
+      "S",
+      "U",
+      "S",
+      "C"
+    ],
+    [
+      "Z",
+      "O",
+      "B",
+      "N",
+      "M",
+      "A",
+      "D",
+      "T",
+      "L",
+      "O"
+    ],
+    [
+      "B",
+      "M",
+      "I",
+      "P",
+      "W",
+      "B",
+      "T",
+      "G",
+      "E",
+      "C"
+    ],
+    [
+      "Q",
+      "K",
+      "K",
+      "L",
+      "K",
+      "A",
+      "H",
+      "V",
+      "I",
+      "O"
+    ],
+    [
+      "Y",
+      "I",
+      "B",
+      "O",
+      "F",
+      "E",
+      "S",
+      "A",
+      "V",
+      "O"
+    ],
+    [
+      "N",
+      "T",
+      "M",
+      "N",
+      "R",
+      "M",
+      "H",
+      "H",
+      "K",
+      "N"
+    ],
+    [
+      "A",
+      "Q",
+      "B",
+      "U",
+      "B",
+      "B",
+      "L",
+      "E",
+      "G",
+      "F"
+    ]
+  ],
+  "words": [
+    {
+      "word": "BLOOM",
+      "gloss": "A flower; also to produce flowers.",
+      "path": [
+        {
+          "r": 1,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 3,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 1
+        },
+        {
+          "r": 5,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "BUBBLE",
+      "gloss": "A thin film of liquid filled with air.",
+      "path": [
+        {
+          "r": 9,
+          "c": 2
+        },
+        {
+          "r": 9,
+          "c": 3
+        },
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 6
+        },
+        {
+          "r": 9,
+          "c": 7
+        }
+      ]
+    },
+    {
+      "word": "COCOON",
+      "gloss": "A silky case spun by insect larvae.",
+      "path": [
+        {
+          "r": 3,
+          "c": 9
+        },
+        {
+          "r": 4,
+          "c": 9
+        },
+        {
+          "r": 5,
+          "c": 9
+        },
+        {
+          "r": 6,
+          "c": 9
+        },
+        {
+          "r": 7,
+          "c": 9
+        },
+        {
+          "r": 8,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "PUMPKIN",
+      "gloss": "A large orange gourd.",
+      "path": [
+        {
+          "r": 2,
+          "c": 6
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 5,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 2
+        },
+        {
+          "r": 7,
+          "c": 1
+        },
+        {
+          "r": 8,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "SONG",
+      "gloss": "Music with or without words.",
+      "path": [
+        {
+          "r": 3,
+          "c": 8
+        },
+        {
+          "r": 2,
+          "c": 7
+        },
+        {
+          "r": 1,
+          "c": 6
+        },
+        {
+          "r": 0,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "TASTE",
+      "gloss": "To sense flavor.",
+      "path": [
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 2,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "WASH",
+      "gloss": "To clean with water.",
+      "path": [
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 6,
+          "c": 5
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 8,
+          "c": 7
+        }
+      ]
+    },
+    {
+      "word": "WIPE",
+      "gloss": "To clean or dry by rubbing.",
+      "path": [
+        {
+          "r": 3,
+          "c": 4
+        },
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 2
+        },
+        {
+          "r": 0,
+          "c": 1
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-16T04:54:28.229Z"
+}

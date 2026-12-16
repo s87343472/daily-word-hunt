@@ -1,0 +1,397 @@
+{
+  "id": "cities-2027-05-14",
+  "playDate": "2027-05-14",
+  "pack": "cities",
+  "series": "cities",
+  "theme": "places",
+  "title": "Cities & Places",
+  "description": "Streets, landmarks, and travel vocabulary for place lovers.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "Y",
+      "R",
+      "O",
+      "T",
+      "C",
+      "A",
+      "F",
+      "U",
+      "S",
+      "I"
+    ],
+    [
+      "K",
+      "E",
+      "D",
+      "A",
+      "N",
+      "E",
+      "M",
+      "O",
+      "R",
+      "P"
+    ],
+    [
+      "P",
+      "F",
+      "G",
+      "P",
+      "D",
+      "P",
+      "H",
+      "F",
+      "C",
+      "B"
+    ],
+    [
+      "B",
+      "O",
+      "G",
+      "A",
+      "R",
+      "E",
+      "Y",
+      "O",
+      "F",
+      "X"
+    ],
+    [
+      "J",
+      "U",
+      "A",
+      "V",
+      "L",
+      "W",
+      "M",
+      "A",
+      "X",
+      "Y"
+    ],
+    [
+      "X",
+      "N",
+      "W",
+      "E",
+      "B",
+      "L",
+      "S",
+      "A",
+      "T",
+      "G"
+    ],
+    [
+      "H",
+      "T",
+      "J",
+      "M",
+      "X",
+      "I",
+      "E",
+      "N",
+      "P",
+      "F"
+    ],
+    [
+      "K",
+      "A",
+      "U",
+      "E",
+      "M",
+      "C",
+      "U",
+      "R",
+      "V",
+      "U"
+    ],
+    [
+      "F",
+      "I",
+      "P",
+      "N",
+      "G",
+      "O",
+      "Q",
+      "D",
+      "Y",
+      "Z"
+    ],
+    [
+      "G",
+      "N",
+      "V",
+      "T",
+      "C",
+      "V",
+      "P",
+      "W",
+      "F",
+      "Z"
+    ]
+  ],
+  "words": [
+    {
+      "word": "COUNTY",
+      "gloss": "A territorial division within a country.",
+      "path": [
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 8,
+          "c": 5
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 6,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 8
+        },
+        {
+          "r": 4,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "FACTORY",
+      "gloss": "A building where goods are made.",
+      "path": [
+        {
+          "r": 0,
+          "c": 6
+        },
+        {
+          "r": 0,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 4
+        },
+        {
+          "r": 0,
+          "c": 3
+        },
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 0,
+          "c": 1
+        },
+        {
+          "r": 0,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "FOUNTAIN",
+      "gloss": "A structure that sends water into the air.",
+      "path": [
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 3,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 1
+        },
+        {
+          "r": 5,
+          "c": 1
+        },
+        {
+          "r": 6,
+          "c": 1
+        },
+        {
+          "r": 7,
+          "c": 1
+        },
+        {
+          "r": 8,
+          "c": 1
+        },
+        {
+          "r": 9,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "FOYER",
+      "gloss": "An entrance area in a building.",
+      "path": [
+        {
+          "r": 3,
+          "c": 8
+        },
+        {
+          "r": 3,
+          "c": 7
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "GALLERY",
+      "gloss": "A room or building for art displays.",
+      "path": [
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 6,
+          "c": 6
+        },
+        {
+          "r": 7,
+          "c": 7
+        },
+        {
+          "r": 8,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "MAP",
+      "gloss": "A drawing of an area’s features.",
+      "path": [
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "PAVEMENT",
+      "gloss": "A hard road or walkway surface.",
+      "path": [
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 4,
+          "c": 3
+        },
+        {
+          "r": 5,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 8,
+          "c": 3
+        },
+        {
+          "r": 9,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "PROMENADE",
+      "gloss": "A public walkway, often by the water.",
+      "path": [
+        {
+          "r": 1,
+          "c": 9
+        },
+        {
+          "r": 1,
+          "c": 8
+        },
+        {
+          "r": 1,
+          "c": 7
+        },
+        {
+          "r": 1,
+          "c": 6
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 1,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 2
+        },
+        {
+          "r": 1,
+          "c": 1
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-16T04:54:28.239Z"
+}
