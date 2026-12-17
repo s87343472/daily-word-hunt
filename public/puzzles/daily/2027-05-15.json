@@ -1,0 +1,361 @@
+{
+  "id": "daily-2027-05-15",
+  "playDate": "2027-05-15",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "B",
+      "H",
+      "H",
+      "H",
+      "H",
+      "N",
+      "G",
+      "L",
+      "L",
+      "U"
+    ],
+    [
+      "X",
+      "R",
+      "G",
+      "C",
+      "I",
+      "V",
+      "F",
+      "Q",
+      "P",
+      "I"
+    ],
+    [
+      "V",
+      "A",
+      "E",
+      "J",
+      "R",
+      "V",
+      "B",
+      "M",
+      "P",
+      "E"
+    ],
+    [
+      "O",
+      "V",
+      "H",
+      "L",
+      "U",
+      "A",
+      "A",
+      "L",
+      "K",
+      "P"
+    ],
+    [
+      "J",
+      "E",
+      "Y",
+      "E",
+      "P",
+      "L",
+      "T",
+      "L",
+      "B",
+      "Y"
+    ],
+    [
+      "Z",
+      "N",
+      "Y",
+      "T",
+      "A",
+      "M",
+      "O",
+      "S",
+      "H",
+      "T"
+    ],
+    [
+      "W",
+      "R",
+      "D",
+      "J",
+      "X",
+      "T",
+      "I",
+      "O",
+      "Y",
+      "S"
+    ],
+    [
+      "X",
+      "R",
+      "E",
+      "I",
+      "D",
+      "X",
+      "H",
+      "S",
+      "R",
+      "K"
+    ],
+    [
+      "C",
+      "I",
+      "N",
+      "D",
+      "E",
+      "R",
+      "D",
+      "E",
+      "J",
+      "K"
+    ],
+    [
+      "Z",
+      "W",
+      "S",
+      "P",
+      "I",
+      "D",
+      "E",
+      "R",
+      "R",
+      "B"
+    ]
+  ],
+  "words": [
+    {
+      "word": "CINDER",
+      "gloss": "A piece of partly burned coal or wood.",
+      "path": [
+        {
+          "r": 8,
+          "c": 0
+        },
+        {
+          "r": 8,
+          "c": 1
+        },
+        {
+          "r": 8,
+          "c": 2
+        },
+        {
+          "r": 8,
+          "c": 3
+        },
+        {
+          "r": 8,
+          "c": 4
+        },
+        {
+          "r": 8,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "HEATHER",
+      "gloss": "A low shrub with purple flowers.",
+      "path": [
+        {
+          "r": 3,
+          "c": 2
+        },
+        {
+          "r": 4,
+          "c": 3
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 6,
+          "c": 5
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 8,
+          "c": 7
+        },
+        {
+          "r": 9,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "LAMP",
+      "gloss": "A device that gives light.",
+      "path": [
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 2,
+          "c": 7
+        },
+        {
+          "r": 1,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "RAVEN",
+      "gloss": "A large black bird.",
+      "path": [
+        {
+          "r": 1,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 3,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 1
+        },
+        {
+          "r": 5,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "SIMPLE",
+      "gloss": "Easy to understand; not complex.",
+      "path": [
+        {
+          "r": 7,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 2,
+          "c": 2
+        }
+      ]
+    },
+    {
+      "word": "SPIDER",
+      "gloss": "An eight-legged arachnid.",
+      "path": [
+        {
+          "r": 9,
+          "c": 2
+        },
+        {
+          "r": 9,
+          "c": 3
+        },
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 6
+        },
+        {
+          "r": 9,
+          "c": 7
+        }
+      ]
+    },
+    {
+      "word": "STARCH",
+      "gloss": "A carbohydrate in plants used in food.",
+      "path": [
+        {
+          "r": 5,
+          "c": 7
+        },
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 1,
+          "c": 3
+        },
+        {
+          "r": 0,
+          "c": 2
+        }
+      ]
+    },
+    {
+      "word": "TYPE",
+      "gloss": "A category; also printed characters.",
+      "path": [
+        {
+          "r": 5,
+          "c": 9
+        },
+        {
+          "r": 4,
+          "c": 9
+        },
+        {
+          "r": 3,
+          "c": 9
+        },
+        {
+          "r": 2,
+          "c": 9
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-17T17:00:54.592Z"
+}

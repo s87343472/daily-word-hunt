@@ -1,0 +1,357 @@
+{
+  "id": "nature-2027-05-15",
+  "playDate": "2027-05-15",
+  "pack": "nature",
+  "series": "nature",
+  "theme": "nature",
+  "title": "Nature Series",
+  "description": "Trees, weather, wildlife, and outdoor words — a calm themed daily series.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "R",
+      "I",
+      "D",
+      "G",
+      "E",
+      "Y",
+      "V",
+      "T",
+      "J",
+      "X"
+    ],
+    [
+      "E",
+      "B",
+      "U",
+      "X",
+      "L",
+      "V",
+      "X",
+      "G",
+      "N",
+      "L"
+    ],
+    [
+      "A",
+      "N",
+      "A",
+      "Y",
+      "F",
+      "I",
+      "S",
+      "U",
+      "O",
+      "G"
+    ],
+    [
+      "O",
+      "G",
+      "O",
+      "N",
+      "O",
+      "R",
+      "E",
+      "H",
+      "P",
+      "E"
+    ],
+    [
+      "M",
+      "A",
+      "Q",
+      "C",
+      "S",
+      "H",
+      "O",
+      "R",
+      "E",
+      "Y"
+    ],
+    [
+      "H",
+      "X",
+      "R",
+      "H",
+      "E",
+      "I",
+      "U",
+      "R",
+      "R",
+      "S"
+    ],
+    [
+      "B",
+      "Y",
+      "O",
+      "D",
+      "H",
+      "N",
+      "E",
+      "Z",
+      "A",
+      "E"
+    ],
+    [
+      "H",
+      "S",
+      "I",
+      "E",
+      "N",
+      "S",
+      "I",
+      "C",
+      "B",
+      "R"
+    ],
+    [
+      "W",
+      "I",
+      "P",
+      "O",
+      "I",
+      "U",
+      "Y",
+      "P",
+      "V",
+      "Z"
+    ],
+    [
+      "W",
+      "H",
+      "Y",
+      "N",
+      "L",
+      "O",
+      "T",
+      "F",
+      "Y",
+      "V"
+    ]
+  ],
+  "words": [
+    {
+      "word": "GEYSER",
+      "gloss": "A hot spring that erupts.",
+      "path": [
+        {
+          "r": 2,
+          "c": 9
+        },
+        {
+          "r": 3,
+          "c": 9
+        },
+        {
+          "r": 4,
+          "c": 9
+        },
+        {
+          "r": 5,
+          "c": 9
+        },
+        {
+          "r": 6,
+          "c": 9
+        },
+        {
+          "r": 7,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "HERON",
+      "gloss": "A long-legged wading bird.",
+      "path": [
+        {
+          "r": 3,
+          "c": 7
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "IVY",
+      "gloss": "A climbing evergreen plant.",
+      "path": [
+        {
+          "r": 2,
+          "c": 5
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "PINECONE",
+      "gloss": "The seed-bearing cone of a pine tree.",
+      "path": [
+        {
+          "r": 8,
+          "c": 7
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 6,
+          "c": 5
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 3
+        },
+        {
+          "r": 3,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 1,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "RESIN",
+      "gloss": "A sticky substance from some trees.",
+      "path": [
+        {
+          "r": 5,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 6
+        },
+        {
+          "r": 7,
+          "c": 5
+        },
+        {
+          "r": 8,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "RIDGE",
+      "gloss": "A long narrow elevation of land.",
+      "path": [
+        {
+          "r": 0,
+          "c": 0
+        },
+        {
+          "r": 0,
+          "c": 1
+        },
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 0,
+          "c": 3
+        },
+        {
+          "r": 0,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "SHORE",
+      "gloss": "Land along the edge of a body of water.",
+      "path": [
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 7
+        },
+        {
+          "r": 4,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "TUNDRA",
+      "gloss": "A cold treeless plain.",
+      "path": [
+        {
+          "r": 9,
+          "c": 6
+        },
+        {
+          "r": 8,
+          "c": 5
+        },
+        {
+          "r": 7,
+          "c": 4
+        },
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 5,
+          "c": 2
+        },
+        {
+          "r": 4,
+          "c": 1
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-17T17:00:54.596Z"
+}
