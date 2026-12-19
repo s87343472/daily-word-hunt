@@ -1,0 +1,357 @@
+{
+  "id": "daily-2027-05-17",
+  "playDate": "2027-05-17",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "W",
+      "E",
+      "A",
+      "P",
+      "O",
+      "N",
+      "Z",
+      "N",
+      "T",
+      "G"
+    ],
+    [
+      "X",
+      "L",
+      "Q",
+      "R",
+      "F",
+      "I",
+      "L",
+      "S",
+      "S",
+      "D"
+    ],
+    [
+      "X",
+      "L",
+      "O",
+      "X",
+      "J",
+      "L",
+      "D",
+      "T",
+      "B",
+      "E"
+    ],
+    [
+      "U",
+      "A",
+      "I",
+      "O",
+      "E",
+      "J",
+      "E",
+      "R",
+      "M",
+      "S"
+    ],
+    [
+      "U",
+      "S",
+      "W",
+      "W",
+      "P",
+      "L",
+      "G",
+      "O",
+      "D",
+      "X"
+    ],
+    [
+      "L",
+      "S",
+      "K",
+      "I",
+      "B",
+      "S",
+      "C",
+      "N",
+      "A",
+      "J"
+    ],
+    [
+      "W",
+      "N",
+      "J",
+      "O",
+      "N",
+      "J",
+      "K",
+      "G",
+      "Y",
+      "Q"
+    ],
+    [
+      "I",
+      "C",
+      "N",
+      "Z",
+      "R",
+      "D",
+      "X",
+      "C",
+      "X",
+      "M"
+    ],
+    [
+      "O",
+      "A",
+      "G",
+      "Y",
+      "L",
+      "X",
+      "O",
+      "Y",
+      "O",
+      "O"
+    ],
+    [
+      "P",
+      "F",
+      "P",
+      "L",
+      "E",
+      "H",
+      "L",
+      "W",
+      "R",
+      "L"
+    ]
+  ],
+  "words": [
+    {
+      "word": "HELP",
+      "gloss": "To make it easier for someone.",
+      "path": [
+        {
+          "r": 9,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 3
+        },
+        {
+          "r": 9,
+          "c": 2
+        }
+      ]
+    },
+    {
+      "word": "INKWELL",
+      "gloss": "A small container for ink.",
+      "path": [
+        {
+          "r": 7,
+          "c": 0
+        },
+        {
+          "r": 6,
+          "c": 1
+        },
+        {
+          "r": 5,
+          "c": 2
+        },
+        {
+          "r": 4,
+          "c": 3
+        },
+        {
+          "r": 3,
+          "c": 4
+        },
+        {
+          "r": 2,
+          "c": 5
+        },
+        {
+          "r": 1,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "LOCK",
+      "gloss": "A fastening device; also a canal section.",
+      "path": [
+        {
+          "r": 9,
+          "c": 9
+        },
+        {
+          "r": 8,
+          "c": 8
+        },
+        {
+          "r": 7,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "NOBLE",
+      "gloss": "Having high moral qualities; also aristocratic.",
+      "path": [
+        {
+          "r": 7,
+          "c": 2
+        },
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 3,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "SPOOL",
+      "gloss": "A cylinder on which thread is wound.",
+      "path": [
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 1,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "STRONG",
+      "gloss": "Having power or force.",
+      "path": [
+        {
+          "r": 1,
+          "c": 7
+        },
+        {
+          "r": 2,
+          "c": 7
+        },
+        {
+          "r": 3,
+          "c": 7
+        },
+        {
+          "r": 4,
+          "c": 7
+        },
+        {
+          "r": 5,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 7
+        }
+      ]
+    },
+    {
+      "word": "WEAPON",
+      "gloss": "A tool used to harm or defend.",
+      "path": [
+        {
+          "r": 0,
+          "c": 0
+        },
+        {
+          "r": 0,
+          "c": 1
+        },
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 0,
+          "c": 3
+        },
+        {
+          "r": 0,
+          "c": 4
+        },
+        {
+          "r": 0,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "WINDOW",
+      "gloss": "An opening that lets in light.",
+      "path": [
+        {
+          "r": 4,
+          "c": 2
+        },
+        {
+          "r": 5,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 4
+        },
+        {
+          "r": 7,
+          "c": 5
+        },
+        {
+          "r": 8,
+          "c": 6
+        },
+        {
+          "r": 9,
+          "c": 7
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-19T15:39:33.942Z"
+}

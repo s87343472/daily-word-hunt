@@ -1,0 +1,357 @@
+{
+  "id": "nature-2027-05-17",
+  "playDate": "2027-05-17",
+  "pack": "nature",
+  "series": "nature",
+  "theme": "nature",
+  "title": "Nature Series",
+  "description": "Trees, weather, wildlife, and outdoor words — a calm themed daily series.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "X",
+      "D",
+      "F",
+      "G",
+      "M",
+      "F",
+      "P",
+      "A",
+      "S",
+      "L"
+    ],
+    [
+      "M",
+      "A",
+      "O",
+      "T",
+      "U",
+      "H",
+      "G",
+      "W",
+      "U",
+      "X"
+    ],
+    [
+      "I",
+      "N",
+      "S",
+      "Q",
+      "L",
+      "F",
+      "W",
+      "E",
+      "N",
+      "L"
+    ],
+    [
+      "S",
+      "X",
+      "S",
+      "K",
+      "C",
+      "B",
+      "C",
+      "L",
+      "R",
+      "U"
+    ],
+    [
+      "T",
+      "E",
+      "I",
+      "S",
+      "H",
+      "O",
+      "M",
+      "F",
+      "E",
+      "R"
+    ],
+    [
+      "N",
+      "L",
+      "L",
+      "W",
+      "L",
+      "I",
+      "T",
+      "O",
+      "E",
+      "F"
+    ],
+    [
+      "I",
+      "S",
+      "S",
+      "O",
+      "H",
+      "Q",
+      "N",
+      "S",
+      "O",
+      "G"
+    ],
+    [
+      "E",
+      "I",
+      "G",
+      "O",
+      "I",
+      "R",
+      "I",
+      "T",
+      "O",
+      "W"
+    ],
+    [
+      "N",
+      "Y",
+      "L",
+      "O",
+      "J",
+      "N",
+      "Z",
+      "Q",
+      "C",
+      "J"
+    ],
+    [
+      "Y",
+      "F",
+      "E",
+      "E",
+      "R",
+      "L",
+      "A",
+      "R",
+      "O",
+      "C"
+    ]
+  ],
+  "words": [
+    {
+      "word": "CORALREEF",
+      "gloss": "A ridge of coral near the sea surface.",
+      "path": [
+        {
+          "r": 9,
+          "c": 9
+        },
+        {
+          "r": 9,
+          "c": 8
+        },
+        {
+          "r": 9,
+          "c": 7
+        },
+        {
+          "r": 9,
+          "c": 6
+        },
+        {
+          "r": 9,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 3
+        },
+        {
+          "r": 9,
+          "c": 2
+        },
+        {
+          "r": 9,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "ECOLOGY",
+      "gloss": "The study of living things and their environment.",
+      "path": [
+        {
+          "r": 2,
+          "c": 7
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 7,
+          "c": 2
+        },
+        {
+          "r": 8,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "FOSSIL",
+      "gloss": "Preserved remains of ancient life.",
+      "path": [
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 1,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 2
+        },
+        {
+          "r": 4,
+          "c": 2
+        },
+        {
+          "r": 5,
+          "c": 2
+        }
+      ]
+    },
+    {
+      "word": "ISLE",
+      "gloss": "A small island.",
+      "path": [
+        {
+          "r": 7,
+          "c": 1
+        },
+        {
+          "r": 6,
+          "c": 1
+        },
+        {
+          "r": 5,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "MIST",
+      "gloss": "A thin fog.",
+      "path": [
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 2,
+          "c": 0
+        },
+        {
+          "r": 3,
+          "c": 0
+        },
+        {
+          "r": 4,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "word": "MULCH",
+      "gloss": "Material spread on soil to protect plants.",
+      "path": [
+        {
+          "r": 0,
+          "c": 4
+        },
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "RESIN",
+      "gloss": "A sticky substance from some trees.",
+      "path": [
+        {
+          "r": 4,
+          "c": 9
+        },
+        {
+          "r": 5,
+          "c": 8
+        },
+        {
+          "r": 6,
+          "c": 7
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 8,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "SAP",
+      "gloss": "The fluid that circulates in a plant.",
+      "path": [
+        {
+          "r": 0,
+          "c": 8
+        },
+        {
+          "r": 0,
+          "c": 7
+        },
+        {
+          "r": 0,
+          "c": 6
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-19T15:39:33.951Z"
+}

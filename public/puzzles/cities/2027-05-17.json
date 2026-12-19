@@ -1,0 +1,409 @@
+{
+  "id": "cities-2027-05-17",
+  "playDate": "2027-05-17",
+  "pack": "cities",
+  "series": "cities",
+  "theme": "places",
+  "title": "Cities & Places",
+  "description": "Streets, landmarks, and travel vocabulary for place lovers.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "E",
+      "B",
+      "C",
+      "R",
+      "A",
+      "B",
+      "T",
+      "E",
+      "S",
+      "S"
+    ],
+    [
+      "P",
+      "W",
+      "A",
+      "M",
+      "T",
+      "E",
+      "G",
+      "S",
+      "F",
+      "E"
+    ],
+    [
+      "E",
+      "T",
+      "Z",
+      "C",
+      "K",
+      "E",
+      "A",
+      "P",
+      "S",
+      "I"
+    ],
+    [
+      "K",
+      "I",
+      "A",
+      "R",
+      "K",
+      "P",
+      "E",
+      "U",
+      "Q",
+      "C"
+    ],
+    [
+      "S",
+      "S",
+      "A",
+      "V",
+      "R",
+      "P",
+      "O",
+      "R",
+      "O",
+      "G"
+    ],
+    [
+      "F",
+      "M",
+      "B",
+      "E",
+      "E",
+      "H",
+      "A",
+      "M",
+      "T",
+      "M"
+    ],
+    [
+      "V",
+      "U",
+      "D",
+      "D",
+      "N",
+      "R",
+      "P",
+      "C",
+      "Z",
+      "S"
+    ],
+    [
+      "W",
+      "N",
+      "B",
+      "W",
+      "T",
+      "A",
+      "N",
+      "O",
+      "K",
+      "O"
+    ],
+    [
+      "U",
+      "M",
+      "O",
+      "Q",
+      "S",
+      "Y",
+      "R",
+      "X",
+      "I",
+      "Q"
+    ],
+    [
+      "F",
+      "T",
+      "O",
+      "S",
+      "K",
+      "C",
+      "R",
+      "O",
+      "W",
+      "D"
+    ]
+  ],
+  "words": [
+    {
+      "word": "BACKPACK",
+      "gloss": "A bag carried on the back.",
+      "path": [
+        {
+          "r": 0,
+          "c": 1
+        },
+        {
+          "r": 1,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 3,
+          "c": 4
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 5,
+          "c": 6
+        },
+        {
+          "r": 6,
+          "c": 7
+        },
+        {
+          "r": 7,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "COMPASS",
+      "gloss": "A device showing magnetic north.",
+      "path": [
+        {
+          "r": 3,
+          "c": 9
+        },
+        {
+          "r": 4,
+          "c": 8
+        },
+        {
+          "r": 5,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 6
+        },
+        {
+          "r": 7,
+          "c": 5
+        },
+        {
+          "r": 8,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "CROWD",
+      "gloss": "A large group of people.",
+      "path": [
+        {
+          "r": 9,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 6
+        },
+        {
+          "r": 9,
+          "c": 7
+        },
+        {
+          "r": 9,
+          "c": 8
+        },
+        {
+          "r": 9,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "MARKET",
+      "gloss": "A place where goods are bought and sold.",
+      "path": [
+        {
+          "r": 5,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 1,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "STREET",
+      "gloss": "A public road in a city or town.",
+      "path": [
+        {
+          "r": 6,
+          "c": 9
+        },
+        {
+          "r": 5,
+          "c": 8
+        },
+        {
+          "r": 4,
+          "c": 7
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 2,
+          "c": 5
+        },
+        {
+          "r": 1,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "TAVERN",
+      "gloss": "A place serving drinks and food.",
+      "path": [
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 3,
+          "c": 2
+        },
+        {
+          "r": 4,
+          "c": 3
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 6,
+          "c": 5
+        },
+        {
+          "r": 7,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "TOWNHOUSE",
+      "gloss": "A multi-story house sharing walls.",
+      "path": [
+        {
+          "r": 9,
+          "c": 1
+        },
+        {
+          "r": 8,
+          "c": 2
+        },
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 4
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 3,
+          "c": 7
+        },
+        {
+          "r": 2,
+          "c": 8
+        },
+        {
+          "r": 1,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "UNDERPASS",
+      "gloss": "A passage under a road or railway.",
+      "path": [
+        {
+          "r": 8,
+          "c": 0
+        },
+        {
+          "r": 7,
+          "c": 1
+        },
+        {
+          "r": 6,
+          "c": 2
+        },
+        {
+          "r": 5,
+          "c": 3
+        },
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 2,
+          "c": 6
+        },
+        {
+          "r": 1,
+          "c": 7
+        },
+        {
+          "r": 0,
+          "c": 8
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-19T15:39:33.957Z"
+}
