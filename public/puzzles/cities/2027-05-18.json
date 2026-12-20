@@ -1,0 +1,385 @@
+{
+  "id": "cities-2027-05-18",
+  "playDate": "2027-05-18",
+  "pack": "cities",
+  "series": "cities",
+  "theme": "places",
+  "title": "Cities & Places",
+  "description": "Streets, landmarks, and travel vocabulary for place lovers.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "L",
+      "F",
+      "I",
+      "H",
+      "E",
+      "L",
+      "I",
+      "P",
+      "A",
+      "D"
+    ],
+    [
+      "V",
+      "O",
+      "J",
+      "L",
+      "O",
+      "Y",
+      "K",
+      "F",
+      "G",
+      "A"
+    ],
+    [
+      "C",
+      "O",
+      "T",
+      "T",
+      "A",
+      "G",
+      "E",
+      "R",
+      "C",
+      "H"
+    ],
+    [
+      "L",
+      "N",
+      "I",
+      "R",
+      "K",
+      "R",
+      "A",
+      "I",
+      "D",
+      "L"
+    ],
+    [
+      "O",
+      "E",
+      "E",
+      "T",
+      "R",
+      "F",
+      "F",
+      "A",
+      "L",
+      "A"
+    ],
+    [
+      "W",
+      "T",
+      "A",
+      "Y",
+      "F",
+      "F",
+      "Z",
+      "A",
+      "S",
+      "T"
+    ],
+    [
+      "I",
+      "T",
+      "Y",
+      "I",
+      "A",
+      "U",
+      "A",
+      "K",
+      "V",
+      "I"
+    ],
+    [
+      "J",
+      "B",
+      "T",
+      "R",
+      "W",
+      "H",
+      "A",
+      "R",
+      "F",
+      "P"
+    ],
+    [
+      "J",
+      "I",
+      "T",
+      "Y",
+      "H",
+      "C",
+      "J",
+      "Y",
+      "T",
+      "A"
+    ],
+    [
+      "D",
+      "A",
+      "E",
+      "M",
+      "O",
+      "D",
+      "H",
+      "X",
+      "M",
+      "C"
+    ]
+  ],
+  "words": [
+    {
+      "word": "CAPITAL",
+      "gloss": "The city where a government is based.",
+      "path": [
+        {
+          "r": 9,
+          "c": 9
+        },
+        {
+          "r": 8,
+          "c": 9
+        },
+        {
+          "r": 7,
+          "c": 9
+        },
+        {
+          "r": 6,
+          "c": 9
+        },
+        {
+          "r": 5,
+          "c": 9
+        },
+        {
+          "r": 4,
+          "c": 9
+        },
+        {
+          "r": 3,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "COTTAGE",
+      "gloss": "A small simple house.",
+      "path": [
+        {
+          "r": 2,
+          "c": 0
+        },
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 2,
+          "c": 5
+        },
+        {
+          "r": 2,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "DOME",
+      "gloss": "A rounded roof.",
+      "path": [
+        {
+          "r": 9,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 4
+        },
+        {
+          "r": 9,
+          "c": 3
+        },
+        {
+          "r": 9,
+          "c": 2
+        }
+      ]
+    },
+    {
+      "word": "FERRY",
+      "gloss": "A boat that carries people across water.",
+      "path": [
+        {
+          "r": 1,
+          "c": 7
+        },
+        {
+          "r": 2,
+          "c": 6
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 5,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "GRAFFITI",
+      "gloss": "Writing or drawings on public surfaces.",
+      "path": [
+        {
+          "r": 1,
+          "c": 8
+        },
+        {
+          "r": 2,
+          "c": 7
+        },
+        {
+          "r": 3,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 5
+        },
+        {
+          "r": 5,
+          "c": 4
+        },
+        {
+          "r": 6,
+          "c": 3
+        },
+        {
+          "r": 7,
+          "c": 2
+        },
+        {
+          "r": 8,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "word": "HELIPAD",
+      "gloss": "A landing area for helicopters.",
+      "path": [
+        {
+          "r": 0,
+          "c": 3
+        },
+        {
+          "r": 0,
+          "c": 4
+        },
+        {
+          "r": 0,
+          "c": 5
+        },
+        {
+          "r": 0,
+          "c": 6
+        },
+        {
+          "r": 0,
+          "c": 7
+        },
+        {
+          "r": 0,
+          "c": 8
+        },
+        {
+          "r": 0,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "TRAFFIC",
+      "gloss": "Vehicles moving on a road.",
+      "path": [
+        {
+          "r": 8,
+          "c": 2
+        },
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 6,
+          "c": 4
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 3,
+          "c": 7
+        },
+        {
+          "r": 2,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "WHARF",
+      "gloss": "A platform for docking ships.",
+      "path": [
+        {
+          "r": 7,
+          "c": 4
+        },
+        {
+          "r": 7,
+          "c": 5
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 7,
+          "c": 7
+        },
+        {
+          "r": 7,
+          "c": 8
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-20T15:55:07.389Z"
+}

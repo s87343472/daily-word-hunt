@@ -1,0 +1,353 @@
+{
+  "id": "daily-2027-05-18",
+  "playDate": "2027-05-18",
+  "pack": "daily",
+  "series": "daily",
+  "theme": "general",
+  "title": "Daily Word Hunt",
+  "description": "The main free daily word search — general vocabulary, new grid every day.",
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    [
+      "B",
+      "L",
+      "V",
+      "X",
+      "Y",
+      "E",
+      "K",
+      "N",
+      "X",
+      "E"
+    ],
+    [
+      "H",
+      "V",
+      "T",
+      "T",
+      "L",
+      "D",
+      "N",
+      "V",
+      "K",
+      "W"
+    ],
+    [
+      "L",
+      "P",
+      "I",
+      "T",
+      "S",
+      "M",
+      "F",
+      "Z",
+      "P",
+      "N"
+    ],
+    [
+      "H",
+      "N",
+      "N",
+      "C",
+      "U",
+      "H",
+      "E",
+      "V",
+      "A",
+      "V"
+    ],
+    [
+      "U",
+      "E",
+      "C",
+      "L",
+      "A",
+      "T",
+      "A",
+      "W",
+      "T",
+      "S"
+    ],
+    [
+      "G",
+      "X",
+      "O",
+      "E",
+      "R",
+      "M",
+      "S",
+      "D",
+      "P",
+      "L"
+    ],
+    [
+      "Q",
+      "C",
+      "L",
+      "U",
+      "Q",
+      "L",
+      "U",
+      "R",
+      "E",
+      "O"
+    ],
+    [
+      "H",
+      "R",
+      "S",
+      "I",
+      "S",
+      "A",
+      "O",
+      "S",
+      "X",
+      "Y"
+    ],
+    [
+      "V",
+      "F",
+      "L",
+      "V",
+      "F",
+      "U",
+      "O",
+      "D",
+      "L",
+      "F"
+    ],
+    [
+      "V",
+      "H",
+      "H",
+      "X",
+      "T",
+      "Z",
+      "E",
+      "J",
+      "A",
+      "G"
+    ]
+  ],
+  "words": [
+    {
+      "word": "COLUMN",
+      "gloss": "A vertical pillar.",
+      "path": [
+        {
+          "r": 6,
+          "c": 1
+        },
+        {
+          "r": 5,
+          "c": 2
+        },
+        {
+          "r": 4,
+          "c": 3
+        },
+        {
+          "r": 3,
+          "c": 4
+        },
+        {
+          "r": 2,
+          "c": 5
+        },
+        {
+          "r": 1,
+          "c": 6
+        }
+      ]
+    },
+    {
+      "word": "GENTLE",
+      "gloss": "Mild and kind in manner.",
+      "path": [
+        {
+          "r": 5,
+          "c": 0
+        },
+        {
+          "r": 4,
+          "c": 1
+        },
+        {
+          "r": 3,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 0,
+          "c": 5
+        }
+      ]
+    },
+    {
+      "word": "OASIS",
+      "gloss": "A fertile spot in a desert.",
+      "path": [
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 7,
+          "c": 5
+        },
+        {
+          "r": 7,
+          "c": 4
+        },
+        {
+          "r": 7,
+          "c": 3
+        },
+        {
+          "r": 7,
+          "c": 2
+        }
+      ]
+    },
+    {
+      "word": "SHADE",
+      "gloss": "Comparative darkness; also a tint.",
+      "path": [
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 8
+        }
+      ]
+    },
+    {
+      "word": "SPROUT",
+      "gloss": "A young shoot of a plant.",
+      "path": [
+        {
+          "r": 4,
+          "c": 9
+        },
+        {
+          "r": 5,
+          "c": 8
+        },
+        {
+          "r": 6,
+          "c": 7
+        },
+        {
+          "r": 7,
+          "c": 6
+        },
+        {
+          "r": 8,
+          "c": 5
+        },
+        {
+          "r": 9,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "word": "SUMAC",
+      "gloss": "A shrub with clustered fruit.",
+      "path": [
+        {
+          "r": 7,
+          "c": 7
+        },
+        {
+          "r": 6,
+          "c": 6
+        },
+        {
+          "r": 5,
+          "c": 5
+        },
+        {
+          "r": 4,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 3
+        }
+      ]
+    },
+    {
+      "word": "SWAN",
+      "gloss": "A large graceful water bird.",
+      "path": [
+        {
+          "r": 5,
+          "c": 6
+        },
+        {
+          "r": 4,
+          "c": 7
+        },
+        {
+          "r": 3,
+          "c": 8
+        },
+        {
+          "r": 2,
+          "c": 9
+        }
+      ]
+    },
+    {
+      "word": "UNITY",
+      "gloss": "The state of being one.",
+      "path": [
+        {
+          "r": 4,
+          "c": 0
+        },
+        {
+          "r": 3,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 1,
+          "c": 3
+        },
+        {
+          "r": 0,
+          "c": 4
+        }
+      ]
+    }
+  ],
+  "largePrintFriendly": true,
+  "createdAt": "2026-12-20T15:55:07.375Z"
+}
