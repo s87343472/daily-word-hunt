@@ -3,9 +3,12 @@
 name: Generate pack puzzles
 
 on:
-  schedule:
-    # 11:00 UTC ≈ morning America/New_York (EST/EDT)
-    - cron: "0 11 * * *"
+  # PAUSED (words-001, 2026-12-21): daily auto-refill disabled so no new pack /
+  # daily pages are added while the indexing plan is decided.
+  # To RESUME: uncomment the three lines below (keep `on:` structure intact).
+  # schedule:
+  #   # 11:00 UTC ≈ morning America/New_York (EST/EDT)
+  #   - cron: "0 11 * * *"
   workflow_dispatch:
     inputs:
       horizon:
