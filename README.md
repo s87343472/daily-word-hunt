@@ -65,7 +65,7 @@ pnpm gen:puzzle --pack daily --date 2026-08-07 --force
 ```
 
 **CI:** `.github/workflows/generate-puzzles.yml`  
-Actions → **Generate pack puzzles** → Run workflow (or daily cron UTC 11:00).
+Actions → **Generate pack puzzles** → Run workflow (manual only; the daily cron is paused, see the workflow header to resume).
 
 ## Deploy (Cloudflare Pages)
 
