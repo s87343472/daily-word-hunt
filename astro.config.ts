@@ -13,6 +13,7 @@ import {
 } from "@shikijs/transformers";
 import { transformerFileName } from "./src/utils/transformers/fileName";
 import config from "./astro-paper.config";
+import { isIndexableDatePage } from "./src/lib/seo/datePages";
 
 function todayInSiteTz(): string {
   const tz = config.site.timezone ?? "UTC";
@@ -28,20 +29,20 @@ function sitemapInclude(page: string): boolean {
   // Tool / thin surfaces
   if (page.includes("/search")) return false;
   // Blog monthly archives off in product nav
-  if (
-    config.features?.showArchives === false &&
-    page.includes("/archives")
-  ) {
+  if (config.features?.showArchives === false && page.includes("/archives")) {
     return false;
   }
   // Legacy redirects are empty shells if ever emitted
   if (page.endsWith("/play/") || page.includes("/play/print")) return false;
 
-  // Unreleased calendar stock: keep out of sitemap until calendar day
-  const dated = page.match(
-    /\/(?:daily|packs\/[^/]+)\/(\d{4}-\d{2}-\d{2})\/?$/
-  );
-  if (dated && dated[1] > todayInSiteTz()) return false;
+  // Dated puzzle pages: only recent days + metrics-backed exceptions.
+  // /packs/daily/{date} is a duplicate of /daily/{date} (canonical there).
+  const today = todayInSiteTz();
+  const daily = page.match(/\/daily\/(\d{4}-\d{2}-\d{2})\/?$/);
+  const packed = page.match(/\/packs\/([^/]+)\/(\d{4}-\d{2}-\d{2})\/?$/);
+  if (packed && packed[1] === "daily") return false;
+  if (daily && !isIndexableDatePage("daily", daily[1], today)) return false;
+  if (packed && !isIndexableDatePage(packed[1], packed[2], today)) return false;
 
   return true;
 }

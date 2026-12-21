@@ -1,4 +1,5 @@
 ---
+import { isIndexableDatePage } from "@/lib/seo/datePages";
 import fs from "node:fs";
 import path from "node:path";
 import { getRelativeLocaleUrl } from "astro:i18n";
@@ -7,20 +8,15 @@ import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import JsonLd from "@/components/JsonLd.astro";
 import WordSearchGame from "@/components/game/WordSearchGame.astro";
-import {
-  formatDateInTimeZone,
-  isValidPuzzleDate,
-} from "@/lib/puzzle/daily";
+import { formatDateInTimeZone, isValidPuzzleDate } from "@/lib/puzzle/daily";
 import {
   getAllPacks,
+  getDefaultPack,
   getPack,
   listPackDates,
   puzzleJsonPath,
 } from "@/lib/puzzle/packs";
-import {
-  breadcrumbSchema,
-  dailyPuzzleSchema,
-} from "@/lib/seo/schemas";
+import { breadcrumbSchema, dailyPuzzleSchema } from "@/lib/seo/schemas";
 import config from "@/config";
 
 type PuzzleFile = {
@@ -69,11 +65,19 @@ const description = wordPreview
   ? `${pack.title} word search for ${date}. Find: ${wordPreview}${words.length > 8 ? ", and more" : ""}.`
   : `${pack.title} word search for ${date}. Free browser play.`;
 
+// /packs/daily/{date} duplicates /daily/{date}: canonical there, no noindex.
+const isDailyDup = pack.id === getDefaultPack().id;
+const canonicalURL = isDailyDup
+  ? new URL(getRelativeLocaleUrl(locale, `daily/${date}`), Astro.site).href
+  : undefined;
+const noindex =
+  isFuture || (!isDailyDup && !isIndexableDatePage(pack.id, date, today));
+
 const largePrint = Astro.url.searchParams.get("a11y") === "1";
 const puzzleUrl = puzzleJsonPath(pack.id, date);
 ---
 
-<Layout {title} {description} noindex={isFuture}>
+<Layout {title} {description} {noindex} {canonicalURL}>
   <Fragment slot="head">
     {
       !isFuture && (
@@ -116,11 +120,7 @@ const puzzleUrl = puzzleJsonPath(pack.id, date);
         <a href={getRelativeLocaleUrl(locale, "packs")}>All series</a>
         ·
         <a href={getRelativeLocaleUrl(locale, "")}>Home daily</a>
-        {
-          isFuture && (
-            <span class="archive-future"> · Not released yet</span>
-          )
-        }
+        {isFuture && <span class="archive-future"> · Not released yet</span>}
       </p>
     </header>
 
