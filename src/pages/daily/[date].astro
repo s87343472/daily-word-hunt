@@ -1,4 +1,5 @@
 ---
+import { isIndexableDatePage } from "@/lib/seo/datePages";
 /**
  * Short URL for the default daily pack archive.
  * Canonical series architecture lives under /packs/{id}/…
@@ -11,15 +12,13 @@ import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import JsonLd from "@/components/JsonLd.astro";
 import WordSearchGame from "@/components/game/WordSearchGame.astro";
+import { formatDateInTimeZone, isValidPuzzleDate } from "@/lib/puzzle/daily";
 import {
-  formatDateInTimeZone,
-  isValidPuzzleDate,
-} from "@/lib/puzzle/daily";
-import { getDefaultPack, listPackDates, puzzleJsonPath } from "@/lib/puzzle/packs";
-import {
-  breadcrumbSchema,
-  dailyPuzzleSchema,
-} from "@/lib/seo/schemas";
+  getDefaultPack,
+  listPackDates,
+  puzzleJsonPath,
+} from "@/lib/puzzle/packs";
+import { breadcrumbSchema, dailyPuzzleSchema } from "@/lib/seo/schemas";
 import config from "@/config";
 
 type PuzzleFile = {
@@ -68,12 +67,17 @@ const description = wordPreview
 const largePrint = Astro.url.searchParams.get("a11y") === "1";
 const puzzleUrl = puzzleJsonPath(pack.id, date);
 const canonicalURL = new URL(
-  getRelativeLocaleUrl(locale, `packs/${pack.id}/${date}`),
+  getRelativeLocaleUrl(locale, `daily/${date}`),
   Astro.site
 ).href;
 ---
 
-<Layout {title} {description} noindex={isFuture} canonicalURL={canonicalURL}>
+<Layout
+  {title}
+  {description}
+  noindex={isFuture || !isIndexableDatePage("daily", date, today)}
+  canonicalURL={canonicalURL}
+>
   <Fragment slot="head">
     {
       !isFuture && (
@@ -112,11 +116,7 @@ const canonicalURL = new URL(
         <a href={getRelativeLocaleUrl(locale, `packs/${pack.id}`)}
           >{pack.title}</a
         >
-        {
-          isFuture && (
-            <span class="archive-future"> · Not released yet</span>
-          )
-        }
+        {isFuture && <span class="archive-future"> · Not released yet</span>}
       </p>
     </header>
 
